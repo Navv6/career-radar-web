@@ -1,5 +1,7 @@
 import type {Item, UserState, Workspace} from './model';
 const REPO='Navv6/career-radar';
+export class GitHubTokenExpiredError extends Error {}
+
 export class RepoClient {
  private token:string;
  userSha=''; head='';
@@ -15,7 +17,7 @@ export class RepoClient {
        throw new Error(`${stage} 실패 (404). ${reason} 토큰 설정에서 Resource owner: Navv6 → Only select repositories: career-radar → Contents: Read and write를 확인하세요. career-radar-web만 선택하면 개인 데이터를 읽을 수 없습니다.`);
      }
      if(r.status===409||r.status===422)throw new Error('다른 기기에서 데이터가 변경되었습니다. 새로고침 후 수정 내용을 다시 적용하세요.');
-     if(r.status===401)throw new Error(`${stage} 실패 (401). 토큰이 유효하지 않습니다. 만료·폐기 여부와 복사한 값을 확인하세요.`);
+     if(r.status===401)throw new GitHubTokenExpiredError(`${stage} 실패 (401). 토큰이 유효하지 않습니다. 만료·폐기 여부와 복사한 값을 확인하세요.`);
      if(r.status===403||r.status===429)throw new Error(`${stage} 실패 (${r.status}). GitHub 토큰의 저장소·Contents 권한 또는 API 호출 제한을 확인하세요.`);
      throw new Error(`${stage} 실패 (${r.status}). 잠시 후 다시 시도하세요.`);
    }

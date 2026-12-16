@@ -1,6 +1,7 @@
 'use client';
 import {useEffect,useMemo,useRef,useState} from 'react';
-import {RepoClient} from '../lib/github';
+import {GitHubTokenExpiredError,RepoClient} from '../lib/github';
+import {forgetEditorToken,readEditorToken,rememberEditorToken} from '../lib/editor-token';
 import {Item,Workspace,UserState,text,stage,stages,applied,closed,merged,editJob,safeUrl} from '../lib/model';
 const views=['대시보드','채용공고','진행 중','종료 이력','공고 비교','계획·학습','탐색 기록','내 경험·설정'];
 const details=['duties','requirements','preferred','matches','gaps','evidence','reason','education','experience','employment','salary','published','verified','deadline'];
@@ -10,6 +11,7 @@ export default function Home(){
  const [editableWorkspace,setWorkspace]=useState<Workspace|null>(null),[view,setView]=useState('대시보드'),[busy,setBusy]=useState(false),[error,setError]=useState(''),[notice,setNotice]=useState('');
  const [publicWorkspace,setPublicWorkspace]=useState<Workspace|null>(null);
  const [publicError,setPublicError]=useState('');
+ const [restoringEditor,setRestoringEditor]=useState(true);
  const canEdit=editableWorkspace!==null;
  const workspace=editableWorkspace??publicWorkspace;
  useEffect(()=>{
@@ -31,16 +33,80 @@ export default function Home(){
  const [query,setQuery]=useState(''),[region,setRegion]=useState('전체'),[priority,setPriority]=useState('전체'),[status,setStatus]=useState('전체');
  const [selected,setSelected]=useState<string[]>([]),[detail,setDetail]=useState<string|null>(null),[editing,setEditing]=useState<Item|null>(null),[restore,setRestore]=useState<UserState|null>(null);
  const tokenRef=useRef<HTMLInputElement>(null),client=useRef<RepoClient|null>(null);
+ useEffect(()=>{
+   let cancelled=false;
+   let pending:RepoClient|null=null;
+   async function restoreEditor(){
+     try{
+       const token=await readEditorToken();
+       if(!token||cancelled)return;
+       const candidate=new RepoClient(token);
+       pending=candidate;
+       const data=await candidate.load();
+       if(cancelled)return;
+       client.current=candidate;
+       pending=null;
+       setWorkspace(data);
+     }catch(cause){
+       if(cancelled)return;
+       if(cause instanceof GitHubTokenExpiredError){
+         try{await forgetEditorToken();}catch{/* The original error remains visible. */}
+       }
+       if(!cancelled)setError(cause instanceof GitHubTokenExpiredError?cause.message:'저장된 편집 연결을 복원하지 못했습니다. 필요하면 다시 연결하세요.');
+     }finally{
+       pending?.destroy();
+       if(!cancelled)setRestoringEditor(false);
+     }
+   }
+   void restoreEditor();
+   return ()=>{cancelled=true;pending?.destroy();};
+ },[]);
  const jobs=useMemo(()=>workspace?merged(workspace):[],[workspace]);const review=jobs.filter(j=>!applied(j));
  const allFiltered=jobs.filter(j=>(`${j.company} ${j.title} ${j.role} ${j.requirements}`).toLowerCase().includes(query.toLowerCase())&&(region==='전체'||String(j.location).includes(region))&&(priority==='전체'||j.priority===priority||workspace?.rankings[j.id]?.priority===priority)&&(status==='전체'||j.status===status));
  const visible=allFiltered.filter(j=>view==='진행 중'?applied(j)&&!closed(j):view==='종료 이력'?closed(j):!applied(j));
  const current=jobs.find(j=>j.id===detail);
- async function connect(e:React.FormEvent){e.preventDefault();setBusy(true);setError('');const token=tokenRef.current?.value.trim()||'';if(tokenRef.current)tokenRef.current.value='';try{client.current?.destroy();client.current=new RepoClient(token);setWorkspace(await client.current.load());}catch(e){client.current?.destroy();client.current=null;setError((e as Error).message);}finally{setBusy(false);}}
+ async function connect(e:React.FormEvent){
+   e.preventDefault();
+   const token=tokenRef.current?.value.trim()||'';
+   if(!token||restoringEditor||busy)return;
+   if(tokenRef.current)tokenRef.current.value='';
+   setBusy(true);
+   setError('');
+   const candidate=new RepoClient(token);
+   try{
+     const data=await candidate.load();
+     client.current?.destroy();
+     client.current=candidate;
+     setWorkspace(data);
+     try{await rememberEditorToken(token);}
+     catch{setNotice('편집은 연결됐지만 이 브라우저가 토큰 저장을 허용하지 않아 다음에 다시 연결해야 합니다.');}
+   }catch(cause){
+     candidate.destroy();
+     setError((cause as Error).message);
+   }finally{
+     setBusy(false);
+   }
+ }
  async function save(user:UserState){if(!client.current||!editableWorkspace)return;setBusy(true);setError('');setNotice('');try{await client.current.save(user);setWorkspace({...editableWorkspace,user});setNotice('비공개 저장소에 저장하고 재조회했습니다.');setEditing(null);setRestore(null);}catch(e){setError((e as Error).message);}finally{setBusy(false);}}
- function lock(){client.current?.destroy();client.current=null;setWorkspace(null);setView('대시보드');setDetail(null);setEditing(null);setRestore(null);setSelected([]);setError('');setNotice('');}
- const connection=<form className="connect-card" onSubmit={connect}><span className="pill">편집 권한</span><h2>워크스페이스 연결</h2><p>GitHub 원본에 변경 사항을 저장하려면 연결하세요.</p><label htmlFor="token">GitHub 저장소 접근 토큰</label><input id="token" type="password" ref={tokenRef} required autoComplete="off" placeholder="저장소에 한정된 토큰"/><p className="hint">Navv6/career-radar에 한정된 fine-grained token · Contents 읽기/쓰기 권한. 토큰은 현재 탭 메모리에만 유지되며 새로고침하면 사라집니다.</p><button className="primary" disabled={busy}>{busy?'연결 확인 중…':'연결하기'}</button></form>;
+ async function lock(){
+   setBusy(true);
+   setError('');
+   setNotice('');
+   client.current?.destroy();
+   client.current=null;
+   try{await forgetEditorToken();}
+   catch{setError('이 브라우저에서 저장된 연결을 삭제하지 못했습니다. 사이트 데이터를 지우면 저장된 연결을 제거할 수 있습니다.');}
+   setWorkspace(null);
+   setView('대시보드');
+   setDetail(null);
+   setEditing(null);
+   setRestore(null);
+   setSelected([]);
+   setBusy(false);
+ }
+ const connection=<form className="connect-card" onSubmit={connect}><span className="pill">편집 권한</span><h2>워크스페이스 연결</h2><p>GitHub 원본에 변경 사항을 저장하려면 연결하세요.</p><label htmlFor="token">GitHub 저장소 접근 토큰</label><input id="token" type="password" ref={tokenRef} required autoComplete="off" placeholder="저장소에 한정된 토큰"/><p className="hint">Navv6/career-radar에 한정된 fine-grained token · Contents 읽기/쓰기 권한. 연결에 성공하면 이 브라우저에 암호화해 저장합니다. 연결 해제로 저장된 토큰을 지울 수 있습니다.</p><button className="primary" disabled={busy||restoringEditor}>{restoringEditor?'저장된 연결 확인 중…':busy?'연결 확인 중…':'연결하기'}</button></form>;
  if(!workspace)return <main className="gate"><h1>Career Radar</h1><p role="status">{publicError||'공개 워크스페이스를 불러오는 중…'}</p>{publicError&&<>{error&&<p role="alert" className="error">{error}</p>}{connection}</>}</main>;
- return <div className="shell"><aside className="sidebar"><div className="wordmark"><span className="logo">◎</span> CAREER<br/> RADAR</div><span className="eyebrow">WORKSPACE</span><nav>{views.map((v,i)=><button key={v} aria-label={v} className={view===v?'active':''} onClick={()=>setView(v)}><span>{['◫','▤','◷','▣','⊞','▧','≋','⚙'][i]}</span>{v}{v==='진행 중'&&<b>{jobs.filter(j=>applied(j)&&!closed(j)).length}</b>}</button>)}</nav><div className="sidebar-bottom"><span className="pill">{canEdit?'편집 연결':'공개 워크스페이스'}</span><p>{text(workspace.user.profile.name)}의 워크스페이스</p>{canEdit?<button onClick={lock}>연결 해제</button>:<a href="#workspace-editor">편집 권한 연결</a>}</div></aside><main className="content"><header><div><div className="eyebrow">CAREER WORKSPACE / {view}</div><h1>{view==='대시보드'&&canEdit?'다음 기회를 준비하는 오늘':view}</h1><p className="muted">기회는 차분하게 살피고, 다음 단계는 분명하게.</p></div><div className="header-actions"><button disabled={busy} onClick={async()=>{if(!canEdit){window.location.reload();return;}setBusy(true);try{setWorkspace(await client.current!.load());setNotice('최신 데이터를 불러왔습니다.');}catch(e){setError((e as Error).message);}finally{setBusy(false);}}}>새로고침</button>{canEdit?<button onClick={()=>download({...workspace,exportedAt:new Date().toISOString()},'career-radar-private-backup.json')}>전체 백업</button>:<a href="#workspace-editor">편집 권한 연결</a>}</div></header>{error&&<div role="alert" className="error">{error}</div>}{notice&&<div role="status" className="notice">{notice}</div>}
+ return <div className="shell"><aside className="sidebar"><div className="wordmark"><span className="logo">◎</span> CAREER<br/> RADAR</div><span className="eyebrow">WORKSPACE</span><nav>{views.map((v,i)=><button key={v} aria-label={v} className={view===v?'active':''} onClick={()=>setView(v)}><span>{['◫','▤','◷','▣','⊞','▧','≋','⚙'][i]}</span>{v}{v==='진행 중'&&<b>{jobs.filter(j=>applied(j)&&!closed(j)).length}</b>}</button>)}</nav><div className="sidebar-bottom"><span className="pill">{canEdit?'편집 연결':'공개 워크스페이스'}</span><p>{text(workspace.user.profile.name)}의 워크스페이스</p>{canEdit?<button disabled={busy} onClick={lock}>연결 해제</button>:<a href="#workspace-editor">편집 권한 연결</a>}</div></aside><main className="content"><header><div><div className="eyebrow">CAREER WORKSPACE / {view}</div><h1>{view==='대시보드'&&canEdit?'다음 기회를 준비하는 오늘':view}</h1><p className="muted">기회는 차분하게 살피고, 다음 단계는 분명하게.</p></div><div className="header-actions"><button disabled={busy} onClick={async()=>{if(!canEdit){window.location.reload();return;}setBusy(true);try{setWorkspace(await client.current!.load());setNotice('최신 데이터를 불러왔습니다.');}catch(e){setError((e as Error).message);}finally{setBusy(false);}}}>새로고침</button>{canEdit?<button onClick={()=>download({...workspace,exportedAt:new Date().toISOString()},'career-radar-private-backup.json')}>전체 백업</button>:<a href="#workspace-editor">편집 권한 연결</a>}</div></header>{error&&<div role="alert" className="error">{error}</div>}{notice&&<div role="status" className="notice">{notice}</div>}
  {view==='대시보드'&&<><section className="welcome"><div><span className="eyebrow">FOCUS ON WHAT FITS</span><h2>경험과 연결되는 기회를 찾아보세요.</h2><p>지원 전 공고와 진행 중인 전형을 나누어 관리합니다.</p><button onClick={()=>setView('채용공고')}>공고 살펴보기</button></div><div className="radar-art" aria-hidden="true"><i/><i/><i/><span>✦</span></div></section><div className="stats"><Stat label="검토할 공고" value={review.length} foot="지원 전 공고"/><Stat label="진행 중" value={jobs.filter(j=>applied(j)&&!closed(j)).length} foot="다음 일정을 확인하세요"/><Stat label="우선 검토" value={review.filter(j=>(j.priority||workspace.rankings[j.id]?.priority)==='A').length} foot="적합도와 확인된 조건 기준"/><Stat label="남은 계획·학습" value={workspace.user.tasks.filter(t=>!t.done).length} foot="한 번에 한 단계씩"/></div><div className="two-col"><section className="panel"><h2>다가오는 일정</h2>{jobs.filter(j=>j.nextActionDate&&!closed(j)).sort((a,b)=>String(a.nextActionDate).localeCompare(String(b.nextActionDate))).map(j=><button className="row" key={j.id} onClick={()=>setDetail(j.id)}><b>{text(j.company)}</b><span>{text(j.nextAction)} · {text(j.nextActionDate)}</span></button>)}{!jobs.some(j=>j.nextActionDate&&!closed(j))&&<p className="muted">등록한 전형 일정이 없습니다.</p>}{workspace.user.tasks.filter(t=>!t.done&&t.kind==='plan').map(t=><div className="row" key={t.id}><b>{text(t.title)}</b><span>{text(t.date)}</span></div>)}</section><section className="panel"><h2>최근 탐색</h2><p>{workspace.scans[0]?.summary ? text(workspace.scans[0].summary) : workspace.scans[0] ? '신규 '+text(workspace.scans[0].added)+'건 · 변경 '+text(workspace.scans[0].updated)+'건' : '탐색 기록 없음'}</p><span className="pill">{text(workspace.scans[0]?.status)}</span><p className="muted">{text(workspace.scans[0]?.at)}</p><button onClick={()=>setView('탐색 기록')}>채널별 결과 확인</button><p className="hint">신규 0건과 탐색 실패를 구분하여 기록합니다.</p></section></div></>}
  {['채용공고','진행 중','종료 이력'].includes(view)&&<><section className="filters"><input aria-label="공고 검색" value={query} onChange={e=>setQuery(e.target.value)} placeholder="회사, 직무, 기술 검색"/><Select label="지역" value={region} values={['전체','서울','경기','인천']} onChange={setRegion}/><Select label="우선순위" value={priority} values={['전체','A','B','C']} onChange={setPriority}/><Select label="검토 상태" value={status} values={['전체','관심','검토 중','보류','지원완료']} onChange={setStatus}/></section><div className="list-heading"><b>{visible.length}개 공고</b><span className="muted">원문 미확인 정보는 추정하지 않습니다.</span></div><div className="job-grid">{visible.map(j=><article className="job-card" key={j.id}><div className="card-top"><span className="company-icon">{text(j.company).slice(0,1)}</span><span className={'priority '+text(j.priority||workspace.rankings[j.id]?.priority)}>우선순위 {text(j.priority||workspace.rankings[j.id]?.priority)}</span></div><p className="muted">{text(j.company)}</p><h2><button className="title-button" onClick={()=>setDetail(j.id)}>{text(j.title)}</button></h2><p>{text(j.location)} · {text(j.employment)}</p><div className="tags"><span>{text(j.experience)}</span><span>{text(j.education)}</span></div><p className="card-summary">{text(j.duties)}</p><div className="card-bottom"><span className="pill">{applied(j)?stage(j):text(j.status)}</span><span className={j.availability==='마감'?'closed':'muted'}>{text(j.availability)}</span></div>{applied(j)&&<p className="hint">다음 일정 {text(j.nextActionDate)}</p>}<div className="card-actions">{canEdit&&<button onClick={()=>setEditing({...j})}>수정</button>}<label><input type="checkbox" aria-label={`${j.company} 비교`} checked={selected.includes(j.id)} onChange={e=>setSelected(e.target.checked?[...selected,j.id].slice(-4):selected.filter(id=>id!==j.id))}/>비교</label>{safeUrl(j.url)&&<a href={safeUrl(j.url)} target="_blank" rel="noopener noreferrer">원문</a>}</div></article>)}</div>{visible.length===0&&<div className="empty">표시할 공고가 없습니다. 필터 또는 전형 상태를 확인하세요.</div>}</>}
  {view==='공고 비교'&&<section className="panel table-wrap"><h2>선택 공고 비교 · 최대 4건</h2>{selected.length?<table><thead><tr><th>항목</th>{selected.map(id=><th key={id}>{text(jobs.find(j=>j.id===id)?.company)}</th>)}</tr></thead><tbody>{['title','location','requirements','experience','education','salary','matches','gaps','priority'].map(k=><tr key={k}><th>{labels[k]||k}</th>{selected.map(id=><td key={id}>{text(jobs.find(j=>j.id===id)?.[k])}</td>)}</tr>)}</tbody></table>:<p>채용공고 카드에서 비교할 공고를 선택하세요.</p>}</section>}
