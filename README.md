@@ -1,23 +1,9 @@
-# Career Radar — public frontend
+# Career Radar
 
-A data-free frontend for a private career workspace. The public page contains a connection form. Personal data is loaded only after the visitor supplies a GitHub token authorized for the private data repository.
+[Open Career Radar](https://navv6.github.io/career-radar-web/)
 
-This repository contains **no job catalog, personal profile, application history, private notes or credentials**. Access to the frontend is public; data access is enforced by GitHub's private-repository authorization. A token is held only in the current tab's memory and is cleared on reload or disconnect. Use a fine-grained token restricted to the private workspace repository and Contents read/write. Never place it in a URL or public issue.
+The public dashboard shows job postings and their current application status without signing in. Its snapshot contains only company, job title, original link, deadline, availability, and the current application status or stage. The catalog and personal data continue to live in the private workspace.
 
-Stack: Next.js static export, TypeScript, Tailwind. GitHub Actions builds, tests and publishes only out/ to GitHub Pages. Source and synthetic tests in this repository are public. Automated research and private JSON storage belong to a separate private repository.
+Use the existing authenticated workspace on the same page to edit application status and access private notes, profile, evaluations and detailed application history. The workspace token lives only in the current tab’s memory.
 
-```sh
-npm ci
-npm run test:model
-npm run typecheck
-npm run build
-python scripts/audit_public.py
-npx playwright install chromium
-npm run test:e2e
-```
-
-Public frontend configuration: `/career-radar-web/`. No OpenAI API key or GitHub secret is required for building or deploying the shell.
-
-Live site: https://navv6.github.io/career-radar-web/
-
-Build, model tests (5), desktop/mobile UI tests (8), public artifact audit and deployment passed in [Actions run 45582513791](https://github.com/Navv6/career-radar-web/actions/runs/45582513791). The deployed anonymous connection screen was checked in a browser. Real owner-authenticated read/write remains a separate acceptance check; the automated UI tests use synthetic data.
+The public feed is read-only. A validated snapshot is published to `public/feeds/jobs.json` independently of private edits. The Pages workflow runs the privacy audit, model tests, build and browser tests before deploying the static export.

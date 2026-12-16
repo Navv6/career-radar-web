@@ -1,0 +1,541 @@
+{
+  "schemaVersion": 1,
+  "jobs": [
+    {
+      "company": "Search OS",
+      "title": "Forward Deployed Engineer",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50260965",
+      "deadline": "상시채용",
+      "availability": "모집중",
+      "applicationStatus": "불합격"
+    },
+    {
+      "company": "뉴로코어",
+      "title": "AI Engineer · LLM & Knowledge",
+      "url": "https://zighang.com/recruitment/cdffa941-eadb-45b6-99cd-22dfc78d1ece",
+      "deadline": "채용시 마감(보조 출처)",
+      "availability": "미확인",
+      "applicationStatus": "관심"
+    },
+    {
+      "company": "SECA",
+      "title": "Forward Deployed AI Engineer",
+      "url": "https://secalabs.com/kr/careers",
+      "deadline": "2026-12-31",
+      "availability": "모집중",
+      "applicationStatus": "관심"
+    },
+    {
+      "company": "아이디오티",
+      "title": "RPA & AI 자동화 · 솔루션 엔지니어",
+      "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55606474",
+      "deadline": "2026-12-18",
+      "availability": "모집중",
+      "applicationStatus": "관심"
+    },
+    {
+      "company": "아정네트웍스",
+      "title": "AI Engineer",
+      "url": "https://recruit.ajd.co.kr/ko/o/240850",
+      "deadline": "상시채용(보조 출처)",
+      "availability": "마감",
+      "applicationStatus": "관심"
+    },
+    {
+      "company": "라이덕",
+      "title": "AI 네이티브 엔지니어 (풀스택, 신입)",
+      "url": "https://m.jobkorea.co.kr/Recruit/GI_Read/50123075",
+      "deadline": "2026-12-06",
+      "availability": "마감",
+      "applicationStatus": "지원완료"
+    },
+    {
+      "company": "인티그레이션(메디스트림)",
+      "title": "[EMR/CRM] Product Engineer",
+      "url": "https://recruit.wanted.co.kr/wd/393171",
+      "deadline": "상시채용(원티드)",
+      "availability": "모집중",
+      "applicationStatus": "지원완료"
+    },
+    {
+      "company": "애자일소다",
+      "title": "AI Platform Engineer",
+      "url": "https://recruit.wanted.co.kr/wd/384686",
+      "deadline": "원티드 상시채용 / 보조 출처 2026-11-30 · 상충·확인 필요",
+      "availability": "모집중",
+      "applicationStatus": "관심"
+    },
+    {
+      "company": "삼양라운드스퀘어㈜",
+      "title": "[삼양라운드스퀘어] Popow - AI Analytics Builder",
+      "url": "https://samyangroundsquare.ninehire.site/job_posting/XJcDPKrK",
+      "deadline": "채용시 마감(공식) / 2027-01-16(잡코리아)",
+      "availability": "모집중",
+      "applicationStatus": "관심"
+    },
+    {
+      "company": "삼양라운드스퀘어㈜",
+      "title": "[삼양라운드스퀘어] Popow - AI Agent Builder",
+      "url": "https://samyangroundsquare.ninehire.site/job_posting/BTr6sMIr",
+      "deadline": "채용 시 마감(공식) / 잡코리아 2027-01-16 기재하나 접수 마감 표시 · 상충",
+      "availability": "모집중",
+      "applicationStatus": "관심"
+    },
+    {
+      "company": "판촉사랑",
+      "title": "[신입/경력 3년 이하] AI 도구를 활용하는 웹 개발자",
+      "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet&wantedAuthNo=K150012611110009",
+      "deadline": "고용24 2026-11-24 12:00 / 사람인 2026-12-10 · 상충",
+      "availability": "모집중",
+      "applicationStatus": "보류"
+    },
+    {
+      "company": "누리아이",
+      "title": "AI와 함께, 감각적으로 코딩하는 바이브 코딩 개발자",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50342590",
+      "deadline": "2026-12-10",
+      "availability": "마감",
+      "applicationStatus": "관심"
+    },
+    {
+      "company": "브릭섬",
+      "title": "Forward Deployed Engineer (FDE) 신입·경력",
+      "url": "https://www.rocketpunch.com/jobs/159675",
+      "deadline": "채용시 마감(로켓펀치·사람인) / 잡코리아 2026-12-18 · 표기 차이",
+      "availability": "마감",
+      "applicationStatus": "관심"
+    },
+    {
+      "company": "브이티코스메틱",
+      "title": "[리들샷] AX 매니저 (업무자동화/데이터)",
+      "url": "https://www.wanted.co.kr/wd/396716",
+      "deadline": "상시채용(원티드 공고)",
+      "availability": "마감",
+      "applicationStatus": "지원완료"
+    },
+    {
+      "company": "랭코드",
+      "title": "AI Agent 개발자",
+      "url": "https://www.wanted.co.kr/wd/399505",
+      "deadline": "2027-01-20",
+      "availability": "마감",
+      "applicationStatus": "지원완료"
+    },
+    {
+      "company": "위시켓",
+      "title": "[AIDP] FDE(Forward Deployed Engineer) (2~10년)",
+      "url": "https://recruit.wanted.co.kr/wd/341270",
+      "deadline": "상시채용",
+      "availability": "모집중",
+      "applicationStatus": "지원완료"
+    },
+    {
+      "company": "비트컴퓨터",
+      "title": "AI 개발자 모집 (헬스케어 / 의료 음성인식·LLM)",
+      "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55458034",
+      "deadline": "2026-12-02 23:59 KST",
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "무월소프트",
+      "title": "AI 에이전트 개발자 신입 모집",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50255804",
+      "deadline": "2026-11-27",
+      "availability": "마감",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "인카금융서비스",
+      "title": "AI 에이전트 엔지니어",
+      "url": "https://m.jobkorea.co.kr/Recruit/GI_Read/50386948",
+      "deadline": "2027-01-16",
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "바인드",
+      "title": "[인턴/신입] AI Native Engineer (AX·FDE)",
+      "url": "https://teambind.ninehire.site/job_posting/iHpZRn43",
+      "deadline": "공식 채용 시 마감 / 잡코리아 2027-01-22",
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "빅시프트",
+      "title": "FDE (Forward Deployed Engineer)",
+      "url": "https://www.bigshift.kr/careers/fde",
+      "deadline": "미기재",
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "백산이엔지",
+      "title": "AI 바이브코딩 개발자 (웹/앱·FDE)",
+      "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=KOS&infoTypeGroup=tb_workinfogubun&wantedAuthNo=232647",
+      "deadline": "2026-12-18",
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "인생2막",
+      "title": "[주식회사 인생2막] 신입 FDE 채용 (AI 계정 무제한/신입가능)",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50252706",
+      "deadline": "상시채용",
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "도슨티",
+      "title": "AI-native Builder (개발자)",
+      "url": "https://career.docenty.ai/jobs/full-stack-problem-solver",
+      "deadline": "상시 모집(로켓펀치), 기업 공식 페이지 지원 안내 활성",
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "스타랩",
+      "title": "스타랩 AX 엔지니어 신입 채용 (Claude Code · AI 업무 자동화)",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50383485",
+      "deadline": "2027-01-16",
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "와이피",
+      "title": "AI 업무 자동화 엔지니어",
+      "url": "https://www.wanted.co.kr/wd/399718",
+      "deadline": "상시채용",
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "일렉테리어",
+      "title": "[일렉테리어] AI 프로블럼 솔버 | 개발·마케팅 올라운더 · 전용 GPU 제공",
+      "url": "https://groupby.kr/positions/13825",
+      "deadline": "마감일 미기재; 원문 지원하기 활성",
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "팀카이",
+      "title": "FDE (Forward Deployed Engineer)",
+      "url": "https://www.wanted.co.kr/wd/369739",
+      "deadline": "상시채용",
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "위홈",
+      "title": "AI Native Engineer",
+      "url": "https://career.rememberapp.co.kr/job/posting/344364",
+      "deadline": "채용 시 마감",
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "매버릭스",
+      "title": "커머스를 혁신할 5번째 팀원을 찾습니다(AI Native Engineer)",
+      "url": "https://groupby.kr/positions/14029",
+      "deadline": null,
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "아크포인트",
+      "title": "AI Product Engineer (연차 무관)",
+      "url": "https://groupby.kr/positions/13890",
+      "deadline": "상시 채용, 적합자 채용 시 조기 마감",
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "주식회사 이나 (INA Co.,Ltd.)",
+      "title": "[10/22(목) 안양시 일자리박람회 참여업체] AI 챗봇 및 업무 자동화 소프트웨어 개발자를 모집합니다.",
+      "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet&wantedAuthNo=K180412610070036",
+      "deadline": "채용시까지",
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "투모로로보틱스",
+      "title": "Forward Deployed Engineer (FDE)",
+      "url": "https://www.wanted.co.kr/wd/357998",
+      "deadline": "상시채용",
+      "availability": "마감",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "위커밋",
+      "title": "FDE (Forward Deployed Engineer) Intern",
+      "url": "https://groupby.kr/positions/13939",
+      "deadline": null,
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "베슬에이아이(VESSL AI)",
+      "title": "Forward Deployed Engineer (Junior)",
+      "url": "https://www.wanted.co.kr/wd/388716",
+      "deadline": "상시채용",
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "데어워크",
+      "title": "AI Product Engineer",
+      "url": "https://recruit.darewalk.com/job_posting/nRbU60Bu",
+      "deadline": "상시 모집",
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "포커스원",
+      "title": "AI 개발자 정규직(AI 네이티브)",
+      "url": "https://www.wanted.co.kr/wd/401625",
+      "deadline": "상시채용",
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "포커스원",
+      "title": "[인턴] AI 개발자 (AI 네이티브)",
+      "url": "https://www.wanted.co.kr/wd/401626",
+      "deadline": "상시채용",
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "대한몰",
+      "title": "[이커머스개발] AI툴 활용 자동화 개발자 (Claude·Cursor 지원)",
+      "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55746898",
+      "deadline": "2027-01-02 23:59 KST",
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "빅시프트",
+      "title": "[정규직 전환형 인턴] AI Engineer Intern",
+      "url": "https://groupby.kr/positions/14040",
+      "deadline": "상시채용 (원티드 동일 공고 확인)",
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "메가존클라우드",
+      "title": "[메가존클라우드] Agentic Engineer (신입)",
+      "url": "https://megahire.ninehire.site/job_posting/ENCcTeH4",
+      "deadline": "상시 모집",
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "원정대",
+      "title": "[경력 채용/식대/주35] 사업운영본부 AI/AX Engineer(개발자)",
+      "url": "https://groupby.kr/positions/14089",
+      "deadline": "수시 채용",
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "애자일소다",
+      "title": "AI Agent Engineer(금융 도메인)",
+      "url": "https://www.wanted.co.kr/wd/401078",
+      "deadline": "2027-01-31",
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "위시켓",
+      "title": "[인턴] AIDP FDE(Forward Deployed Engineer) (2년 이하)",
+      "url": "https://groupby.kr/positions/13215",
+      "deadline": "미공개",
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "클린미션",
+      "title": "풀스택 개발자 (신입 ~ 1년차)",
+      "url": "https://www.wanted.co.kr/wd/401555",
+      "deadline": "2026-12-13",
+      "availability": "마감",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "퓨리오사AI (FuriosaAI)",
+      "title": "Solution Architect (Junior)",
+      "url": "https://furiosa.ai/career/solution-architect-junior-4005964201",
+      "deadline": null,
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "잇솔루션",
+      "title": "이미지 생성 AI 엔지니어 (계약직 6개월)",
+      "url": "https://www.wanted.co.kr/wd/402620",
+      "deadline": "2026-12-24",
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "잇솔루션",
+      "title": "AI FDE(포워드 디플로이드 엔지니어)",
+      "url": "https://www.wanted.co.kr/wd/402611",
+      "deadline": "2026-12-24",
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "잇솔루션",
+      "title": "AI 에이전트 엔지니어 (계약직 6개월)",
+      "url": "https://www.wanted.co.kr/wd/402615",
+      "deadline": "2026-12-24",
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "아스타",
+      "title": "AI Product Engineer (FDE) — 크리스천 AI 서비스 TOG",
+      "url": "https://groupby.kr/positions/14238",
+      "deadline": null,
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "쇼니버스",
+      "title": "[쇼니버스] 개발담당 채용 - 사내 서비스·업무 자동화·AI (신입/경력)",
+      "url": "https://m.jobkorea.co.kr/Recruit/GI_Read/50479267",
+      "deadline": null,
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "캘리버",
+      "title": "Product Engineer / 경력 무관",
+      "url": "https://groupby.kr/positions/14278",
+      "deadline": null,
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "프리더스 (큐닷)",
+      "title": "[큐닷] 이커머스 스타트업 AI 개발자 / AX 담당자를 찾아요.",
+      "url": "https://groupby.kr/positions/10556",
+      "deadline": null,
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "로자이크 (ROSAIC)",
+      "title": "[로자이크(ROSAIC)] 제조 AX Physical AI 엔지니어",
+      "url": "https://groupby.kr/positions/12939",
+      "deadline": null,
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "레브잇",
+      "title": "[키링] Problem Solver (AI Agent)",
+      "url": "https://team.alwayz.co/job_posting/h1igwBcp",
+      "deadline": null,
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "쿨앤쿨",
+      "title": "[쿨앤쿨] 이커머스 AI·AX 솔루션 개발자 (PHP·Python 백엔드)",
+      "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55659726",
+      "deadline": "2026-12-24",
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "에프에이솔루션",
+      "title": "LLM Application 엔지니어",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50512055",
+      "deadline": null,
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "법무법인(유한) 대륜",
+      "title": "법무법인(유한) 대륜 AI 전문 팀원 채용 (판교)",
+      "url": "https://www.rocketpunch.com/jobs/159733",
+      "deadline": null,
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "와이즈튠",
+      "title": "AI-pipeline 개발 및 Flutter 소프트웨어 개발자(신입/경력)",
+      "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55426656",
+      "deadline": "2026-12-28",
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "㈜이앤케이",
+      "title": "AI 업무자동화 및 DX 담당자 모집",
+      "url": "https://m.jobkorea.co.kr/Recruit/GI_Read/50522439",
+      "deadline": "2026-12-17",
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "앵글컴퍼니",
+      "title": "AI FDE 채용",
+      "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55622470",
+      "deadline": "2026-12-19",
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "㈜이루비",
+      "title": "비전 AI·로봇 자동화 엔지니어 / 초기 멤버",
+      "url": "https://m.jobkorea.co.kr/Recruit/GI_Read/50521308",
+      "deadline": "상시채용",
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "토기",
+      "title": "AI 엔지니어",
+      "url": "https://www.wanted.co.kr/wd/351105",
+      "deadline": "상시채용",
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "뷰티셀렉션",
+      "title": "[AX Dept] FDE - Backend Engineer",
+      "url": "https://biodancecareer.ninehire.site/job_posting/mrlZeO4E",
+      "deadline": "상시 모집",
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "스피링크",
+      "title": "AI Agent·RAG 데이터 엔지니어 및 데이터 구축 담당자 채용",
+      "url": "https://m.jobkorea.co.kr/Recruit/GI_Read/50479920",
+      "deadline": "2027-01-03",
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "위브솔루션즈",
+      "title": "AI 에이전트와 함께 성장할 개발자 채용 (신입·경력 3년 이하)",
+      "url": "https://m.jobkorea.co.kr/Recruit/GI_Read/50530894",
+      "deadline": "2027-01-13",
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    },
+    {
+      "company": "동건이엔씨",
+      "title": "AI 업무자동화 및 계측 데이터 시스템 개발자 채용",
+      "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55754637",
+      "deadline": "2027-01-03",
+      "availability": "모집중",
+      "applicationStatus": "미지원"
+    }
+  ]
+}
