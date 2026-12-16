@@ -14,3 +14,9 @@
 .public-results li { display: grid; align-content: start; gap: .3rem; padding: .85rem; border: 1px solid currentColor; border-radius: .65rem; }
 .public-results a { font-weight: 650; text-decoration: underline; overflow-wrap: anywhere; }
 .public-results span, .public-results strong { font-size: .88rem; }
+
+.public-workspace .public-jobs { max-width: none; }
+.public-workspace .stats { margin: 0 0 1.5rem; }
+.public-workspace .public-results { max-height: none; }
+.public-workspace .private-workspace-link { display: inline-block; margin-top: 1.25rem; }
+.public-workspace .private-workspace-connection { max-width: 35rem; margin: 2rem 0; scroll-margin-top: 1.5rem; }

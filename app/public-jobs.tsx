@@ -1,6 +1,12 @@
 'use client';
 
-import {useEffect, useState} from 'react';
+import {useEffect, useState, type ReactNode} from 'react';
+
+const tabs = ['대시보드', '채용공고', '진행 중', '종료 이력'] as const;
+const closedStages = ['합격', '불합격', '지원 철회'];
+const activeStages = ['지원완료', '서류 제출', '서류 검토', '과제', '1차 면접', '2차 면접', '최종 면접', '처우 협의'];
+const inProgress = (job: PublicJob) => activeStages.includes(job.applicationStatus);
+const finished = (job: PublicJob) => closedStages.includes(job.applicationStatus);
 
 type PublicJob = {
   company: string;
@@ -11,7 +17,8 @@ type PublicJob = {
   applicationStatus: string;
 };
 
-export default function PublicJobs() {
+export default function PublicJobs({connection}: {connection: ReactNode}) {
+  const [view, setView] = useState<(typeof tabs)[number]>('대시보드');
   const [jobs, setJobs] = useState<PublicJob[] | null>(null);
   const [unavailable, setUnavailable] = useState(false);
   const [query, setQuery] = useState('');
@@ -35,7 +42,12 @@ export default function PublicJobs() {
     return () => controller.abort();
   }, []);
 
-  const visible = jobs?.filter(job =>
+  const sectionJobs = jobs?.filter(job => {
+    if (view === '진행 중') return inProgress(job);
+    if (view === '종료 이력') return finished(job);
+    return true;
+  });
+  const visible = sectionJobs?.filter(job =>
     (!status || job.applicationStatus === status) &&
     (!hideClosed || job.availability !== '마감') &&
     (job.company + ' ' + job.title).toLocaleLowerCase('ko').includes(query.trim().toLocaleLowerCase('ko'))
@@ -43,6 +55,25 @@ export default function PublicJobs() {
   const statuses = Array.from(new Set(jobs?.map(job => job.applicationStatus) ?? [])).sort();
 
   return (
+    <div className="shell public-workspace">
+      <aside className="sidebar">
+        <div className="wordmark"><span className="logo">◎</span> CAREER RADAR</div>
+        <nav aria-label="워크스페이스 메뉴">
+          {tabs.map(tab => <button key={tab} className={view === tab ? 'active' : ''} aria-current={view === tab ? 'page' : undefined} onClick={() => {
+            setView(tab);
+            setStatus('');
+            setHideClosed(false);
+          }}>{tab}</button>)}
+        </nav>
+        <a href="#private-connection" className="private-workspace-link">비공개 편집 연결</a>
+      </aside>
+      <main className="content">
+        <header><h1>{view}</h1></header>
+        {view === '대시보드' && jobs && <div className="stats">
+          <section className="stat"><span>채용공고</span><strong>{jobs.length}<small>건</small></strong></section>
+          <section className="stat"><span>진행 중</span><strong>{jobs.filter(inProgress).length}<small>건</small></strong></section>
+          <section className="stat"><span>종료 이력</span><strong>{jobs.filter(finished).length}<small>건</small></strong></section>
+        </div>}
     <section aria-labelledby="public-list-title" className="public-jobs">
       <h2 id="public-list-title">채용공고와 지원 상태</h2>
       <div className="public-filters">
@@ -65,5 +96,8 @@ export default function PublicJobs() {
         </li>)}
       </ul>}
     </section>
+    {connection}
+      </main>
+    </div>
   );
 }
