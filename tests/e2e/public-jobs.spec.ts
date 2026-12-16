@@ -13,6 +13,11 @@ test('public jobs can be searched and filtered without a token', async ({page}) 
     },
   }));
   await page.goto('/career-radar-web/');
+  await expect(page.getByRole('heading', {name: '대시보드'})).toBeVisible();
+  await page.getByRole('button', {name: '진행 중'}).click();
+  await expect(page.getByRole('link', {name: 'AI 엔지니어'})).toBeVisible();
+  await expect(page.getByRole('link', {name: '백엔드 개발자'})).toHaveCount(0);
+  await page.getByRole('button', {name: '채용공고'}).click();
   const section = page.getByRole('region', {name: '채용공고와 지원 상태'});
   await expect(section.getByRole('link', {name: 'AI 엔지니어'})).toHaveAttribute('href', 'https://example.com/ai');
   await expect(section.getByText('서류 검토', {exact: true}).last()).toBeVisible();
