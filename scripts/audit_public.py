@@ -12,37 +12,77 @@ for path in (root/'out').rglob('*'):
     if not path.is_file(): continue
     if path.suffix=='.map' or any(part in ('private','catalog','inbox') for part in path.parts): raise SystemExit('Forbidden export path')
     if secret.search(path.read_text(errors='ignore')): raise SystemExit('Credential pattern in export')
-source_feed = root / 'public/feeds/jobs.json'
-export_feed = root / 'out/feeds/jobs.json'
-if source_feed.read_bytes() != export_feed.read_bytes():
-    raise SystemExit('Public job feed differs from source')
 
+source_feed = root / 'public/feeds/workspace.json'
+export_feed = root / 'out/feeds/workspace.json'
+if source_feed.read_bytes() != export_feed.read_bytes():
+    raise SystemExit('Public workspace feed differs from source')
+rules = json.loads((root / 'scripts/public-workspace-fields.json').read_text())
 feed = json.loads(export_feed.read_text(encoding='utf-8'))
-fields = {'company', 'title', 'url', 'deadline', 'availability', 'applicationStatus'}
-statuses = {'미지원', '관심', '보류', '지원완료', '서류 제출', '서류 검토', '과제',
-            '1차 면접', '2차 면접', '최종 면접', '처우 협의', '합격', '불합격', '지원 철회'}
-if set(feed) != {'schemaVersion', 'jobs'} or feed['schemaVersion'] != 1 or not isinstance(feed['jobs'], list):
-    raise SystemExit('Unexpected public job feed schema')
-for row in feed['jobs']:
-    if not isinstance(row, dict) or set(row) != fields:
-        raise SystemExit('Unapproved public fields')
-    for field, limit in {'company': 120, 'title': 240, 'deadline': 140}.items():
-        value = row[field]
-        if field == 'deadline' and value is None:
-            continue
-        if not isinstance(value, str) or not value or len(value) > limit or re.search(r'[\r\n<>]', value):
-            raise SystemExit('Invalid public job text')
-    if row['availability'] not in {'모집중', '마감', '미확인'} or row['applicationStatus'] not in statuses:
-        raise SystemExit('Invalid public status')
-    url = urlsplit(row['url'])
+
+def exact(value, keys):
+    if not isinstance(value, dict) or set(value) != set(keys):
+        raise SystemExit('Unexpected public workspace schema')
+
+def scalar(value):
+    return value is None or isinstance(value, (str, int, float, bool))
+
+def safe_url(value):
+    if value is None:
+        return
+    url = urlsplit(value)
     if url.scheme != 'https' or not url.hostname or url.username or url.password or url.fragment:
         raise SystemExit('Invalid public posting URL')
-    allowed_params = (
+    params = (
         {'rec_idx'} if url.hostname.endswith('.saramin.co.kr') else
         {'infoTypeCd', 'infoTypeGroup', 'wantedAuthNo'} if url.hostname.endswith('.work24.go.kr') else
         set()
     )
-    if any(key not in allowed_params or not re.fullmatch(r'[A-Za-z0-9_]+', value)
-           for key, value in parse_qsl(url.query, keep_blank_values=True)):
-        raise SystemExit('Unexpected public link parameters')
-print('PASS: only approved job and application fields are exported')
+    if any(key not in params or not re.fullmatch(r'[A-Za-z0-9_]+', val)
+           for key, val in parse_qsl(url.query, keep_blank_values=True)):
+        raise SystemExit('Unexpected public URL query')
+
+def row(value, group):
+    if not isinstance(value, dict) or not set(value) <= set(rules[group]):
+        raise SystemExit('Unapproved field in public workspace')
+    for key, item in value.items():
+        if key in {'sources', 'applicationHistory'}:
+            nested = 'sources' if key == 'sources' else 'history'
+            if not isinstance(item, list):
+                raise SystemExit('Invalid public record list')
+            for entry in item:
+                row(entry, nested)
+        elif key == 'url':
+            safe_url(item)
+        elif isinstance(item, list):
+            if not all(scalar(x) for x in item):
+                raise SystemExit('Unexpected nested public field')
+        elif not scalar(item):
+            raise SystemExit('Unexpected nested public field')
+
+exact(feed, {'schemaVersion', 'workspace'})
+if feed['schemaVersion'] != 1:
+    raise SystemExit('Unsupported feed version')
+ws = feed['workspace']
+exact(ws, {'jobs', 'user', 'scans', 'rankings', 'exclusions'})
+exact(ws['user'], {'jobs', 'profile', 'tasks', 'settings'})
+if ws['exclusions'] != [] or ws['user']['settings'] != {}:
+    raise SystemExit('Private settings or exclusions in public feed')
+ids = set()
+for job in ws['jobs']:
+    row(job, 'jobs')
+    if not all(isinstance(job.get(k), str) and job[k] for k in ('id','company','title')) or job['id'] in ids:
+        raise SystemExit('Missing or duplicate public posting')
+    ids.add(job['id'])
+for group, entries in [('userJobs', ws['user']['jobs']), ('rankings', ws['rankings'])]:
+    if not set(entries) <= ids:
+        raise SystemExit('Public workspace references an unknown job')
+    for value in entries.values():
+        row(value, group)
+row(ws['user']['profile'], 'profile')
+for group, entries in [('tasks', ws['user']['tasks']), ('scans', ws['scans'])]:
+    for value in entries:
+        row(value, group)
+if re.search(r'[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}|01[016789][ -]?\d{3,4}[ -]?\d{4}|AKIA[A-Z0-9]{16}|-----BEGIN [^-]*PRIVATE KEY-----', export_feed.read_text(encoding='utf-8')):
+    raise SystemExit('Contact information or credential pattern in the public feed')
+print('PASS: approved workspace fields only')

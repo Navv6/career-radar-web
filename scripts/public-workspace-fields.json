@@ -1,0 +1,102 @@
+{
+  "jobs": [
+    "id",
+    "company",
+    "title",
+    "role",
+    "url",
+    "location",
+    "experience",
+    "education",
+    "employment",
+    "salary",
+    "salaryMin",
+    "salaryMax",
+    "published",
+    "verified",
+    "deadline",
+    "dateNote",
+    "availability",
+    "duties",
+    "requirements",
+    "preferred",
+    "evidence",
+    "sourceLevel",
+    "tags",
+    "sources"
+  ],
+  "userJobs": [
+    "status",
+    "rating",
+    "applyDate",
+    "priority",
+    "evaluation",
+    "matches",
+    "notes",
+    "score",
+    "reason",
+    "gaps",
+    "applicationStage",
+    "applicationHistory",
+    "applicationNotes",
+    "nextAction",
+    "nextActionDate",
+    "company",
+    "title",
+    "location",
+    "duties",
+    "requirements",
+    "preferred",
+    "education",
+    "experience",
+    "employment",
+    "salary"
+  ],
+  "profile": [
+    "name",
+    "headline",
+    "target",
+    "summary",
+    "stack",
+    "experience",
+    "rules",
+    "portfolio"
+  ],
+  "tasks": [
+    "id",
+    "kind",
+    "title",
+    "date",
+    "jobId",
+    "done",
+    "note",
+    "category",
+    "progress"
+  ],
+  "rankings": [
+    "eligible",
+    "score",
+    "priority",
+    "matches",
+    "gaps",
+    "reason",
+    "uncertainties"
+  ],
+  "scans": [
+    "at",
+    "status",
+    "added",
+    "updated",
+    "attemptedChannels",
+    "remoteSearches"
+  ],
+  "sources": [
+    "label",
+    "url"
+  ],
+  "history": [
+    "from",
+    "stage",
+    "at"
+  ]
+}
