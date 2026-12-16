@@ -4,19 +4,4 @@
 @media(max-width:760px){.gate{padding:25px}.gate-grid{grid-template-columns:1fr;gap:35px;padding:40px 0}.gate h1{font-size:38px}.gate-note{display:none}.connect-card{padding:25px}.sidebar{position:static;width:100%;padding:16px;border-right:0;border-bottom:1px solid var(--line)}.sidebar .wordmark{font-size:15px;margin:0 0 15px}.sidebar .eyebrow,.sidebar-bottom{display:none}.sidebar nav{display:flex;overflow-x:auto;gap:4px}.sidebar nav button{white-space:nowrap;font-size:14px;padding:9px}.sidebar nav span{display:none}.shell{display:block}.content{margin:0;padding:24px 18px}h1{font-size:25px}.welcome{padding:22px}.welcome h2{font-size:22px}.radar-art{display:none}.stats{grid-template-columns:repeat(2,1fr)}.two-col,.job-grid{grid-template-columns:1fr}.filters{flex-wrap:wrap;padding:12px}.filters>input{flex-basis:100%}.select-label{flex:1}.select-label select{width:100%;min-width:70px}.list-heading{align-items:flex-start;flex-direction:column}.channel-grid{grid-template-columns:1fr 1fr}.modal{padding:22px}.modal-backdrop{padding:10px}.job-card h2{min-height:0}}
 
 
-.public-jobs { margin: 2rem 0 3rem; max-width: 76rem; }
-.public-filters { display: flex; flex-wrap: wrap; align-items: end; gap: 1rem; margin: 1rem 0; }
-.public-filters label { display: grid; gap: .35rem; }
-.public-filters input[type=search], .public-filters select { color: inherit; border: 1px solid currentColor; border-radius: .5rem; padding: .5rem; }
-.public-filters select option { color: #171717; background: #fff; }
-.public-filters .public-checkbox { display: flex; align-items: center; padding: .5rem 0; }
-.public-results { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,17rem),1fr)); list-style: none; padding: 0; gap: .75rem; max-height: 34rem; overflow: auto; }
-.public-results li { display: grid; align-content: start; gap: .3rem; padding: .85rem; border: 1px solid currentColor; border-radius: .65rem; }
-.public-results a { font-weight: 650; text-decoration: underline; overflow-wrap: anywhere; }
-.public-results span, .public-results strong { font-size: .88rem; }
-
-.public-workspace .public-jobs { max-width: none; }
-.public-workspace .stats { margin: 0 0 1.5rem; }
-.public-workspace .public-results { max-height: none; }
-.public-workspace .private-workspace-link { display: inline-block; margin-top: 1.25rem; }
-.public-workspace .private-workspace-connection { max-width: 35rem; margin: 2rem 0; scroll-margin-top: 1.5rem; }
+.private-workspace-connection { max-width: 36rem; margin: 2rem 0; scroll-margin-top: 1rem; }
