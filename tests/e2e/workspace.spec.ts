@@ -20,7 +20,7 @@ async function mock(page:any,conflict=false,publicFeed=false){
  await route.fulfill({json:data});
  });
 }
-async function login(page:any){await page.goto('/career-radar-web/');await page.getByLabel('GitHub 저장소 접근 토큰').fill('synthetic-test-token');await page.getByRole('button',{name:'연결하기',exact:true}).click();await expect(page.getByRole('heading',{name:'다음 기회를 준비하는 오늘'})).toBeVisible();}
+async function login(page:any,publicFeed=false){await page.goto('/career-radar-web/');if(publicFeed)await page.locator('header').getByRole('button',{name:'편집 권한 연결'}).click();await page.getByLabel('GitHub 저장소 접근 토큰').fill('synthetic-test-token');await page.getByRole('button',{name:'연결하기',exact:true}).click();await expect(page.getByRole('heading',{name:'다음 기회를 준비하는 오늘'})).toBeVisible();}
 test('anonymous shell contains no personal records or persistent credentials',async({page})=>{await mock(page);await page.goto('/career-radar-web/');await expect(page.getByRole('heading',{name:'워크스페이스 연결'})).toBeVisible();await expect(page.getByText('테스트 기업',{exact:true})).toHaveCount(0);expect(await page.evaluate(()=>Object.keys(localStorage))).toEqual([]);});
 for(const failure of [
  {path:'',stage:'저장소 접근'},
@@ -47,8 +47,8 @@ test('mobile has no horizontal document overflow',async({page})=>{await mock(pag
 
 
 test('editor reconnects after reload and disconnect forgets the saved token', async ({page}) => {
-  await mock(page);
-  await login(page);
+  await mock(page,false,true);
+  await login(page,true);
   await page.reload();
   await expect(page.getByRole('heading',{name:'다음 기회를 준비하는 오늘'})).toBeVisible();
   expect(await page.evaluate(()=>Object.keys(localStorage))).toEqual([]);
@@ -72,6 +72,7 @@ test('editor reconnects after reload and disconnect forgets the saved token', as
   await page.getByRole('button',{name:'연결 해제',exact:true}).click();
   await expect(page.getByRole('heading',{name:'대시보드',exact:true})).toBeVisible();
   await page.reload();
+  await page.locator('header').getByRole('button',{name:'편집 권한 연결'}).click();
   await expect(page.getByRole('button',{name:'연결하기',exact:true})).toBeEnabled();
   await expect(page.getByRole('button',{name:'연결 해제',exact:true})).toHaveCount(0);
 });
