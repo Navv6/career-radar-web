@@ -1,7 +1,10 @@
-import {test,expect} from '@playwright/test';
+import {type Page,test,expect} from '@playwright/test';
 const base='https://api.github.com/repos/Navv6/career-radar';
 const fixture={jobs:[{id:'a',company:'테스트 기업',title:'AI Engineer',location:'서울',availability:'모집중'},{id:'b',company:'전형 기업',title:'FDE',location:'인천',availability:'모집중'}],user:{jobs:{b:{status:'지원완료',notes:'보존할 메모'}},profile:{name:'테스트'},tasks:[],settings:{}},scans:[],exclusions:[],rankings:{}};
-async function mock(page:any,conflict=false){
+async function mock(page:Page,conflict=false,publicFeed=false){
+ await page.route("**/feeds/workspace.json",route=>publicFeed
+   ?route.fulfill({json:{schemaVersion:1,workspace:fixture}})
+   :route.fulfill({status:503}));
  let user=structuredClone(fixture.user);
  await page.route(base+'**',async(route:any)=>{
  const url=new URL(route.request().url());let data:any;
@@ -17,8 +20,8 @@ async function mock(page:any,conflict=false){
  await route.fulfill({json:data});
  });
 }
-async function login(page:any){await page.goto('/career-radar-web/');await page.getByLabel('GitHub 저장소 접근 토큰').fill('synthetic-test-token');await page.getByRole('button',{name:'연결하기',exact:true}).click();await expect(page.getByRole('heading',{name:'다음 기회를 준비하는 오늘'})).toBeVisible();}
-test('anonymous shell contains no personal records or persistent credentials',async({page})=>{await page.goto('/career-radar-web/');await expect(page.getByRole('heading',{name:'워크스페이스 연결'})).toBeVisible();await expect(page.getByText('테스트 기업',{exact:true})).toHaveCount(0);expect(await page.evaluate(()=>Object.keys(localStorage))).toEqual([]);});
+async function login(page:Page,publicFeed=false){await page.goto('/career-radar-web/');if(publicFeed)await page.locator('header').getByRole('button',{name:'편집 권한 연결'}).click();await page.getByLabel('GitHub 저장소 접근 토큰').fill('synthetic-test-token');await page.getByRole('button',{name:'연결하기',exact:true}).click();await expect(page.getByRole('heading',{name:'다음 기회를 준비하는 오늘'})).toBeVisible();}
+test('anonymous shell contains no personal records or persistent credentials',async({page})=>{await mock(page);await page.goto('/career-radar-web/');await expect(page.getByRole('heading',{name:'워크스페이스 연결'})).toBeVisible();await expect(page.getByText('테스트 기업',{exact:true})).toHaveCount(0);expect(await page.evaluate(()=>Object.keys(localStorage))).toEqual([]);});
 for(const failure of [
  {path:'',stage:'저장소 접근'},
  {path:'/git/ref/heads/main',stage:'데이터 버전 조회'},
@@ -44,8 +47,8 @@ test('mobile has no horizontal document overflow',async({page})=>{await mock(pag
 
 
 test('editor reconnects after reload and disconnect forgets the saved token', async ({page}) => {
-  await mock(page);
-  await login(page);
+  await mock(page,false,true);
+  await login(page,true);
   await page.reload();
   await expect(page.getByRole('heading',{name:'다음 기회를 준비하는 오늘'})).toBeVisible();
   expect(await page.evaluate(()=>Object.keys(localStorage))).toEqual([]);
@@ -69,6 +72,34 @@ test('editor reconnects after reload and disconnect forgets the saved token', as
   await page.getByRole('button',{name:'연결 해제',exact:true}).click();
   await expect(page.getByRole('heading',{name:'대시보드',exact:true})).toBeVisible();
   await page.reload();
+  await page.locator('header').getByRole('button',{name:'편집 권한 연결'}).click();
   await expect(page.getByRole('button',{name:'연결하기',exact:true})).toBeEnabled();
   await expect(page.getByRole('button',{name:'연결 해제',exact:true})).toHaveCount(0);
+});
+
+test('narrow touch screen can navigate, open editing and save after scrolling',async({page,isMobile})=>{
+  test.skip(!isMobile,'Touch viewport regression');
+  await page.setViewportSize({width:320,height:600});
+  await mock(page,false,true);
+  await page.goto('/career-radar-web/');
+  await expect(page.getByRole('heading',{name:'대시보드',exact:true})).toBeVisible();
+  const menu=page.getByRole('navigation',{name:'워크스페이스 메뉴'});
+  await expect(menu.getByRole('button',{name:'내 경험·설정'})).toBeInViewport();
+  await menu.getByRole('button',{name:'채용공고',exact:true}).tap();
+  await page.getByRole('button',{name:'AI Engineer',exact:true}).tap();
+  await expect(page.getByRole('dialog',{name:'공고 상세'})).toBeVisible();
+  await page.getByRole('button',{name:'닫기',exact:true}).tap();
+  await page.locator('header').getByRole('button',{name:'편집 권한 연결'}).tap();
+  await page.getByLabel('GitHub 저장소 접근 토큰').fill('synthetic-test-token');
+  await page.getByRole('button',{name:'연결하기',exact:true}).tap();
+  await page.getByRole('button',{name:'수정',exact:true}).tap();
+  const edit=page.getByRole('dialog',{name:'공고 수정'});
+  await edit.getByLabel('개인 메모',{exact:true}).fill('모바일 저장 확인');
+  await expect(edit.getByRole('button',{name:'변경 저장'})).toBeInViewport();
+  await edit.getByRole('button',{name:'변경 저장'}).tap();
+  await expect(page.getByRole('status')).toContainText('저장하고 재조회');
+  await page.getByRole('button',{name:'AI Engineer',exact:true}).tap();
+  await expect(page.getByText('모바일 저장 확인',{exact:true})).toBeVisible();
+  await page.getByRole('button',{name:'닫기',exact:true}).tap();
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
 });
