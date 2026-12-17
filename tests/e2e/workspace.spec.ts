@@ -1,7 +1,7 @@
-import {test,expect} from '@playwright/test';
+import {type Page,test,expect} from '@playwright/test';
 const base='https://api.github.com/repos/Navv6/career-radar';
 const fixture={jobs:[{id:'a',company:'테스트 기업',title:'AI Engineer',location:'서울',availability:'모집중'},{id:'b',company:'전형 기업',title:'FDE',location:'인천',availability:'모집중'}],user:{jobs:{b:{status:'지원완료',notes:'보존할 메모'}},profile:{name:'테스트'},tasks:[],settings:{}},scans:[],exclusions:[],rankings:{}};
-async function mock(page:any,conflict=false,publicFeed=false){
+async function mock(page:Page,conflict=false,publicFeed=false){
  await page.route("**/feeds/workspace.json",route=>publicFeed
    ?route.fulfill({json:{schemaVersion:1,workspace:fixture}})
    :route.fulfill({status:503}));
@@ -20,7 +20,7 @@ async function mock(page:any,conflict=false,publicFeed=false){
  await route.fulfill({json:data});
  });
 }
-async function login(page:any,publicFeed=false){await page.goto('/career-radar-web/');if(publicFeed)await page.locator('header').getByRole('button',{name:'편집 권한 연결'}).click();await page.getByLabel('GitHub 저장소 접근 토큰').fill('synthetic-test-token');await page.getByRole('button',{name:'연결하기',exact:true}).click();await expect(page.getByRole('heading',{name:'다음 기회를 준비하는 오늘'})).toBeVisible();}
+async function login(page:Page,publicFeed=false){await page.goto('/career-radar-web/');if(publicFeed)await page.locator('header').getByRole('button',{name:'편집 권한 연결'}).click();await page.getByLabel('GitHub 저장소 접근 토큰').fill('synthetic-test-token');await page.getByRole('button',{name:'연결하기',exact:true}).click();await expect(page.getByRole('heading',{name:'다음 기회를 준비하는 오늘'})).toBeVisible();}
 test('anonymous shell contains no personal records or persistent credentials',async({page})=>{await mock(page);await page.goto('/career-radar-web/');await expect(page.getByRole('heading',{name:'워크스페이스 연결'})).toBeVisible();await expect(page.getByText('테스트 기업',{exact:true})).toHaveCount(0);expect(await page.evaluate(()=>Object.keys(localStorage))).toEqual([]);});
 for(const failure of [
  {path:'',stage:'저장소 접근'},
