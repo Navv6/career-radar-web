@@ -2040,12 +2040,12 @@
         "salaryMin": null,
         "salaryMax": null,
         "published": null,
-        "verified": "2026-12-12",
-        "deadline": "2026-12-24",
+        "verified": "2026-12-18",
+        "deadline": "2026-12-24 23:59 KST",
         "availability": "모집중",
         "duties": "이커머스 AI·AX 솔루션의 PHP·Python 백엔드 개발.",
         "preferred": "해당 직무 경험",
-        "evidence": "사람인 개별 공고에서 2026년 12월 24일 23:59 마감과 입사지원 경로, 경력·학력 무관을 확인.",
+        "evidence": "사람인 접수란에 12월 24일 23:59 마감과 입사지원 방식 표시.",
         "sourceLevel": "플랫폼 원문 확인",
         "tags": [
           "이커머스",
@@ -2074,11 +2074,11 @@
         "salaryMin": null,
         "salaryMax": null,
         "published": null,
-        "verified": "2026-12-12",
-        "deadline": null,
+        "verified": "2026-12-18",
+        "deadline": "상시채용",
         "availability": "모집중",
         "duties": "LLM 기반 AX 솔루션 채용의 LLM Application 개발 직무. 상세 업무 범위 미확인.",
-        "evidence": "잡코리아 개별 공고에 LLM Application 엔지니어 신입·경력 정규직, 상시채용 및 즉시지원 표시. 상세 학력 요건 미확인.",
+        "evidence": "잡코리아 상세 우측 접수란에서 상시채용을 확인.",
         "sourceLevel": "플랫폼 원문 확인",
         "tags": [
           "LLM",
@@ -2181,11 +2181,11 @@
         "salaryMin": null,
         "salaryMax": null,
         "published": null,
-        "verified": "2026-12-13",
+        "verified": "2026-12-18",
         "deadline": "2026-12-17",
-        "availability": "모집중",
+        "availability": "마감",
         "duties": "AI를 활용한 업무 자동화 및 DX 담당",
-        "evidence": "잡코리아 상세에서 12월 17일까지 접수 중이며 경력·학력 무관과 고용 형태를 확인함.",
+        "evidence": "잡코리아 상세에 접수 마감 문구가 표시됨.",
         "sourceLevel": "원문 확인",
         "sources": [
           {
@@ -2208,14 +2208,14 @@
         "salaryMin": null,
         "salaryMax": null,
         "published": null,
-        "verified": "2026-12-14",
-        "deadline": "2026-12-19",
+        "verified": "2026-12-18",
+        "deadline": "2026-12-19 23:59 KST",
         "dateNote": "사람인 접수는 12월 19일 23:59까지. 잡코리아 별도 접수 페이지에는 2027년 1월 18일로 표기되어 사람인 접수 기준을 사용.",
         "availability": "모집중",
         "duties": "고객 현업의 문제를 정의하고 LLM 기반 애플리케이션·에이전트로 해결책을 설계·구현.",
         "requirements": "프로덕션 코드 작성, LLM 앱·에이전트 구현 경험, 고객·현업과 협업하며 문제를 정의하고 실행하는 역량.",
         "preferred": "에이전트 워크플로, 온톨로지·지식 그래프, 제조·금융·공공 프로젝트, 코딩 에이전트 활용.",
-        "evidence": "사람인 원문에 입사지원 채널과 2026-12-19 23:59 접수 마감, 신입 가능 및 학력무관이 표시됨.",
+        "evidence": "사람인 접수란에 12월 19일 23:59 마감과 입사지원 방식 표시.",
         "sourceLevel": "원문 확인",
         "sources": [
           {
@@ -2438,13 +2438,13 @@
         "salaryMin": null,
         "salaryMax": null,
         "published": null,
-        "verified": "2026-12-17",
-        "deadline": "2026-12-19",
+        "verified": "2026-12-18",
+        "deadline": "2026-12-19 23:59 KST",
         "availability": "모집중",
         "duties": "LLM·RAG·AI 에이전트 플랫폼 및 REST API 개발.",
         "requirements": "Python, FastAPI, RAG 파이프라인, 에이전트 프레임워크, Kubernetes, 코딩 에이전트 활용.",
         "preferred": "Neo4j·RDF/SPARQL, vLLM, 검색·생성 품질 평가, GPU 서빙.",
-        "evidence": "사람인 원문에 2026-12-19 23:59까지 입사지원, 정규직과 학력무관 표시.",
+        "evidence": "사람인 접수란에 12월 19일 23:59 마감과 입사지원 방식 표시.",
         "sourceLevel": "원문 확인",
         "tags": [
           "LLM",
@@ -2495,6 +2495,217 @@
             "label": "공고 원문",
             "url": "https://www.wanted.co.kr/wd/369737"
           }
+        ]
+      },
+      {
+        "id": "job-fe53050389f947068c30",
+        "company": "토스",
+        "title": "Forward Deployed Engineer",
+        "url": "https://toss.im/career/job-detail",
+        "location": "서울, 실제 출근 주소 미확인",
+        "experience": "최소 연차 미기재, 백엔드 개발·데이터 연동 역량 요구",
+        "education": "학위 요건 미기재",
+        "employment": "정규직",
+        "salary": null,
+        "salaryMin": null,
+        "salaryMax": null,
+        "published": null,
+        "verified": "2026-12-18",
+        "deadline": null,
+        "availability": "모집중",
+        "duties": "음성 AI 시스템을 사내 조직과 고객 환경에 도입하고, 업무 지식과 실시간 데이터 조회를 연동해 운영을 안정화.",
+        "requirements": "백엔드·데이터 통합, ASR·TTS·LLM·RAG와 에이전트 워크플로우 이해, 기술 협의 역량.",
+        "preferred": "실시간 연결(WebSocket·gRPC·WebRTC) 운영, 고객사 연동, 공통 모듈화 및 풀스택 개발",
+        "evidence": "토스 공식 채용 상세에 정규직 및 Apply 링크 표시. 마감일은 확인되지 않음.",
+        "sourceLevel": "기업 공식 채용 상세",
+        "tags": [
+          "FDE",
+          "ASR",
+          "TTS",
+          "RAG",
+          "Agentic Workflow",
+          "실시간 백엔드"
+        ]
+      },
+      {
+        "id": "job-0388295f31d9d48fc111",
+        "company": "네피리티",
+        "title": "데이터 분석 및 AI 모델 개발 직원 모집",
+        "url": "https://jlab.incruit.com/jobs/2612150004133",
+        "location": "서울 서초구 강남대로12길 23-4 동방빌딩 403호",
+        "experience": "신입·경력",
+        "education": "관련 전공 우대, 필수 학위 기준 미확인",
+        "employment": "정규직·계약직",
+        "salary": null,
+        "salaryMin": null,
+        "salaryMax": null,
+        "published": null,
+        "verified": "2026-12-18",
+        "deadline": "채용 시 마감",
+        "availability": "모집중",
+        "duties": "데이터 분석과 모델 개발, LLM 에이전트·RAG 검색·MCP 도구 연동, API 배포 및 품질 평가.",
+        "requirements": "Python 기반 데이터 또는 AI 구현 능력. 상세 역할별 요건은 원문 확인.",
+        "preferred": "SQLD, RAG·LangChain·LangGraph, Docker 또는 클라우드 배포",
+        "evidence": "인크루트 상세의 신입·경력, 채용 시 마감 및 온라인 접수 방식 확인.",
+        "sourceLevel": "인크루트 채용 상세",
+        "tags": [
+          "RAG",
+          "MCP",
+          "AI Agent",
+          "Python",
+          "데이터 분석",
+          "모델 개발"
+        ]
+      },
+      {
+        "id": "job-9bce96d04fce8a8e9773",
+        "company": "사각",
+        "title": "소프트웨어 엔지니어(AI Agent)",
+        "url": "https://www.rallit.com/positions/3726/%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4-ai-agent",
+        "location": "서울 영등포구 영등포로53길 26 동일빌딩 Camp3",
+        "experience": "관련 실무 2년 이상 또는 동등 역량",
+        "education": "관련 전공 또는 동등한 지식",
+        "employment": "정규직(필요 시 수습 3개월)",
+        "salary": null,
+        "salaryMin": null,
+        "salaryMax": null,
+        "published": null,
+        "verified": "2026-12-18",
+        "deadline": "채용 시 마감",
+        "availability": "모집중",
+        "duties": "도구를 호출하는 AI 에이전트, RAG 및 웹 앱을 개발하고 배포·모니터링·테스트를 자동화.",
+        "requirements": "개발·AI·데이터 중 한 분야의 실무 역량 및 LLM 서비스 개발 경험.",
+        "preferred": "서비스 전 과정 주도, 모델 배포·운영 경험",
+        "evidence": "랠릿 상세에서 정규직, 채용 시 마감 및 지원 버튼 확인.",
+        "sourceLevel": "랠릿 채용 상세",
+        "tags": [
+          "AI Agent",
+          "RAG",
+          "FastAPI",
+          "LangGraph",
+          "테스트 자동화",
+          "배포"
+        ]
+      },
+      {
+        "id": "job-2629a5e880b8a3780cf7",
+        "company": "에스알포스트",
+        "title": "AI개발자 - 음성 관련 채용",
+        "url": "https://www.rallit.com/positions/4293/ai%EA%B0%9C%EB%B0%9C%EC%9E%90-%EC%9D%8C%EC%84%B1-%EA%B4%80%EB%A0%A8-%EC%B1%84%EC%9A%A9",
+        "location": "서울 구로구 디지털로 243 지하이시티 508호",
+        "experience": "경력무관",
+        "education": "구현 결과 중심, 별도 학위 기준 미확인",
+        "employment": "미확인",
+        "salary": null,
+        "salaryMin": null,
+        "salaryMax": null,
+        "published": null,
+        "verified": "2026-12-18",
+        "deadline": "채용 시 마감",
+        "availability": "모집중",
+        "duties": "전화 기반 실시간 음성 처리, VAD 스트리밍, STT/TTS 적용과 대화 품질 개선.",
+        "requirements": "실시간 음성 AI 구현 역량. 세부 기술별 필수 여부는 원문 확인.",
+        "preferred": "SIP/Asterisk, STT/TTS 적용, vLLM 등 LLM 서빙, Python, RAG",
+        "evidence": "랠릿 상세에 채용 시 마감과 지원 버튼 표시.",
+        "sourceLevel": "랠릿 채용 상세",
+        "tags": [
+          "STT",
+          "TTS",
+          "VAD",
+          "vLLM",
+          "Python",
+          "Voice AI",
+          "RAG"
+        ]
+      },
+      {
+        "id": "job-406df5892c5079e88c39",
+        "company": "스켈터랩스",
+        "title": "Forward Deployed Engineer (FDE)",
+        "url": "https://www.skelterlabs.com/creer/applied-ai-project-manager-pm",
+        "location": "서울권, 실제 출근 주소 미확인 및 고객사 파견 가능",
+        "experience": "공고에 경력 표기, 최소 연차 미기재",
+        "education": "컴퓨터공학 관련 학위 또는 이에 준하는 실무 개발 경험",
+        "employment": "정규직(수습 3개월)",
+        "salary": null,
+        "salaryMin": null,
+        "salaryMax": null,
+        "published": null,
+        "verified": "2026-12-18",
+        "deadline": "채용 시 마감",
+        "availability": "모집중",
+        "duties": "고객 요구 정의부터 RAG·지식그래프·Text2SQL, 풀스택 구현·배포 및 운영까지 담당.",
+        "requirements": "Python·TypeScript, LLM 오케스트레이션, 검색/RAG 구축, 지식 기반 검색과 고객 대응.",
+        "preferred": "AI 코딩, 상용 서비스 기획·출시·운영, B2B 솔루션 구축",
+        "evidence": "기업 공식 상세에 정규직, 채용 시 마감, 외부 지원 폼 링크 표시.",
+        "sourceLevel": "기업 공식 채용 상세",
+        "tags": [
+          "FDE",
+          "RAG",
+          "LangGraph",
+          "Text2SQL",
+          "Knowledge Graph",
+          "Ontology"
+        ]
+      },
+      {
+        "id": "job-a233c9394c793f91419c",
+        "company": "제트",
+        "title": "풀스택 개발자 (백엔드 경력 2년 이상)",
+        "url": "https://www.thezet.io/careers",
+        "location": "서울 마포구 백범로31길 21 서울창업허브 606호",
+        "experience": "백엔드 경력 2년 이상",
+        "education": "학위 요건 미기재",
+        "employment": "정규직",
+        "salary": null,
+        "salaryMin": null,
+        "salaryMax": null,
+        "published": null,
+        "verified": "2026-12-18",
+        "deadline": null,
+        "availability": "모집중",
+        "duties": "광고 소재 검색·수집과 광고 생성 자동화를 위한 웹 제품을 개발하고 운영.",
+        "requirements": "백엔드 경험 및 웹 기능 출시·운영 능력. Next.js, FastAPI, PostgreSQL 등 사용.",
+        "preferred": "Claude Code·Codex를 사용한 AI 기반 개발과 Playwright 테스트",
+        "evidence": "기업 채용 페이지에서 해당 직무가 집중 채용 중이며 정규직과 지원 링크가 표시됨. 마감일은 확인되지 않음.",
+        "sourceLevel": "기업 공식 채용 상세",
+        "tags": [
+          "Full Stack",
+          "FastAPI",
+          "Next.js",
+          "Claude Code",
+          "Codex",
+          "Playwright"
+        ]
+      },
+      {
+        "id": "job-7c471cc978bf34f7df42",
+        "company": "제이에이치솔루션",
+        "title": "온톨로지 서비스 개발자",
+        "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55351559",
+        "location": "서울 금천구 가산디지털2로 135 1동 1207~1209호",
+        "experience": "신입·경력, 연차무관",
+        "education": "4년제 대졸 이상, 학위 대체 미공개",
+        "employment": "정규직(수습 3개월)",
+        "salary": null,
+        "salaryMin": null,
+        "salaryMax": null,
+        "published": null,
+        "verified": "2026-12-18",
+        "deadline": "2026-12-20 23:59 KST",
+        "availability": "모집중",
+        "duties": "온톨로지와 지식그래프 개발 및 Python 웹 서비스 연동.",
+        "requirements": "RDF·OWL·SPARQL, 그래프DB, Python 웹 개발, LLM·RAG 이해.",
+        "preferred": "SHACL, 설비 온톨로지(Brick Schema), 추론과 검색 연계",
+        "evidence": "사람인 상세에 입사지원 방식 및 12월 20일 23:59 접수 마감 표시.",
+        "sourceLevel": "사람인 채용 상세",
+        "tags": [
+          "Ontology",
+          "Knowledge Graph",
+          "RDF",
+          "OWL",
+          "SPARQL",
+          "SHACL"
         ]
       }
     ],
@@ -2594,7 +2805,15 @@
           "notes": "",
           "score": null,
           "reason": "현장에 직접 가서 문제를 정의하고 AI 코딩 도구로 개선을 끝까지 수행하는 방식이 Preflight·FDE 지향성과 매우 잘 맞음. 자격 요건 중 한 영역의 '실무 깊이' 증명이 필요.",
-          "gaps": "Vue 3/Fastify 미경험 여부 확인, 현장 사용자 반응 기반 반복 개선 지표 제시, 직접 작성한 코드와 AI 보조 코드의 설명 능력, 의료 운영 프로세스 학습."
+          "gaps": "Vue 3/Fastify 미경험 여부 확인, 현장 사용자 반응 기반 반복 개선 지표 제시, 직접 작성한 코드와 AI 보조 코드의 설명 능력, 의료 운영 프로세스 학습.",
+          "applicationStage": "불합격",
+          "applicationHistory": [
+            {
+              "from": "서류 제출",
+              "stage": "불합격",
+              "at": "2026-12-17T10:33:06.685Z"
+            }
+          ]
         },
         "97aaa896-5b32-46ab-b6cf-f474e5315ea7": {
           "status": "관심",
@@ -2664,7 +2883,15 @@
           "notes": "",
           "score": null,
           "reason": "현업 데이터/자동화 실무와 Preflight가 실제 업무 요건에 높은 적합성을 보여 주는 도전 지원 사례. 사용자 원티드 지원 완료는 확인되었지만 대시보드 지원 상태 필드는 쓰기 도구의 제약으로 직접 변경 불가.",
-          "gaps": "ERP·WMS·다중 판매채널 연계의 실무 규모 미확인, 실제 SQL 튜닝·데이터 정합성 장애 대응과 Git 협업 사례 정리, 업무 효율 개선 수치·증거 준비. 공식 개발직 경력과 프로젝트 개발 경험은 명확히 구분."
+          "gaps": "ERP·WMS·다중 판매채널 연계의 실무 규모 미확인, 실제 SQL 튜닝·데이터 정합성 장애 대응과 Git 협업 사례 정리, 업무 효율 개선 수치·증거 준비. 공식 개발직 경력과 프로젝트 개발 경험은 명확히 구분.",
+          "applicationStage": "불합격",
+          "applicationHistory": [
+            {
+              "from": "서류 제출",
+              "stage": "불합격",
+              "at": "2026-12-17T10:33:40.333Z"
+            }
+          ]
         },
         "9af35d27-5c47-48be-8f01-4c44f5890d45": {
           "status": "지원완료",
@@ -2674,7 +2901,15 @@
           "notes": "",
           "score": 92,
           "reason": "AI 기반 개발 프로세스와 AI 제품 구현을 모두 요구하며 현업 문제 해결 및 검증 경험과 직접 연결",
-          "gaps": "서비스용 Agent 실행 상태·평가, C#/.NET 환경, 고객사 배포 및 출장 조건"
+          "gaps": "서비스용 Agent 실행 상태·평가, C#/.NET 환경, 고객사 배포 및 출장 조건",
+          "applicationStage": "불합격",
+          "applicationHistory": [
+            {
+              "from": "서류 제출",
+              "stage": "불합격",
+              "at": "2026-12-17T10:33:26.374Z"
+            }
+          ]
         },
         "39f5b044-7531-4c63-bfd6-28b838f8fcb0": {
           "status": "지원완료",
@@ -2684,7 +2919,31 @@
           "notes": "2026-11-24 사용자 확인: 지원 완료. 실제 지원일과 후속 전형 일정은 미확인.",
           "score": null,
           "reason": "현장 문제 해결 방식은 잘 맞지만 관련 실무 2년 조건은 확인이 필요. 사용자가 지원 완료했다고 직접 확인.",
-          "gaps": "관련 실무 2년 인정 범위, DB 설계·쿼리 성능 설명, ROI·TCO 수치 근거와 고객 대면 경험 증명."
+          "gaps": "관련 실무 2년 인정 범위, DB 설계·쿼리 성능 설명, ROI·TCO 수치 근거와 고객 대면 경험 증명.",
+          "applicationStage": "불합격",
+          "applicationHistory": [
+            {
+              "from": "서류 제출",
+              "stage": "불합격",
+              "at": "2026-12-17T10:33:17.781Z"
+            }
+          ]
+        },
+        "job-34bd5b34f3bb18c9977c": {
+          "status": "보류",
+          "priority": "B"
+        },
+        "job-ab94123fa0ef57fab07c": {
+          "status": "지원완료",
+          "priority": "B",
+          "applicationStage": "서류 제출",
+          "applicationHistory": [
+            {
+              "from": "미지원",
+              "stage": "서류 제출",
+              "at": "2026-12-17T10:36:27.512Z"
+            }
+          ]
         }
       },
       "profile": {
@@ -3285,30 +3544,12 @@
         ]
       },
       "job-002eb1b0bcb9112d3f98": {
-        "eligible": true,
-        "score": 65,
-        "priority": "B",
-        "matches": [
-          "python"
-        ],
-        "gaps": [],
-        "reason": "공고와 프로필의 확인된 기술·지역·경력·학력 조건을 비교한 규칙 점수. 합격 확률 아님.",
-        "uncertainties": [
-          "salary"
-        ]
+        "eligible": false,
+        "reason": "target_location_not_verified"
       },
       "job-29d8a183506376a878df": {
-        "eligible": true,
-        "score": 55,
-        "priority": "C",
-        "matches": [
-          "llm"
-        ],
-        "gaps": [],
-        "reason": "공고와 프로필의 확인된 기술·지역·경력·학력 조건을 비교한 규칙 점수. 합격 확률 아님.",
-        "uncertainties": [
-          "salary"
-        ]
+        "eligible": false,
+        "reason": "target_location_not_verified"
       },
       "job-c13766d46f4ecd3ebaff": {
         "eligible": true,
@@ -3354,31 +3595,12 @@
         "reason": "target_location_not_verified"
       },
       "job-cf45e32a46e0cac3777d": {
-        "eligible": true,
-        "score": 65,
-        "priority": "B",
-        "matches": [
-          "자동화"
-        ],
-        "gaps": [],
-        "reason": "공고와 프로필의 확인된 기술·지역·경력·학력 조건을 비교한 규칙 점수. 합격 확률 아님.",
-        "uncertainties": [
-          "salary"
-        ]
+        "eligible": false,
+        "reason": "target_location_not_verified"
       },
       "job-e17a71761f491519ee46": {
-        "eligible": true,
-        "score": 70,
-        "priority": "B",
-        "matches": [
-          "llm",
-          "제조"
-        ],
-        "gaps": [],
-        "reason": "공고와 프로필의 확인된 기술·지역·경력·학력 조건을 비교한 규칙 점수. 합격 확률 아님.",
-        "uncertainties": [
-          "salary"
-        ]
+        "eligible": false,
+        "reason": "target_location_not_verified"
       },
       "job-338aed353d4648c172c9": {
         "eligible": true,
@@ -3458,20 +3680,8 @@
         "uncertainties": []
       },
       "job-d5c10650fde8af551151": {
-        "eligible": true,
-        "score": 90,
-        "priority": "A",
-        "matches": [
-          "python",
-          "fastapi",
-          "rag",
-          "llm"
-        ],
-        "gaps": [],
-        "reason": "공고와 프로필의 확인된 기술·지역·경력·학력 조건을 비교한 규칙 점수. 합격 확률 아님.",
-        "uncertainties": [
-          "salary"
-        ]
+        "eligible": false,
+        "reason": "target_role_not_verified"
       },
       "job-1600a712bdb2b6196c87": {
         "eligible": true,
@@ -3485,9 +3695,128 @@
         "uncertainties": [
           "salary"
         ]
+      },
+      "job-fe53050389f947068c30": {
+        "eligible": true,
+        "score": 60,
+        "priority": "B",
+        "matches": [
+          "rag",
+          "llm"
+        ],
+        "gaps": [],
+        "reason": "공고와 프로필의 확인된 기술·지역·경력·학력 조건을 비교한 규칙 점수. 합격 확률 아님.",
+        "uncertainties": [
+          "salary"
+        ]
+      },
+      "job-0388295f31d9d48fc111": {
+        "eligible": true,
+        "score": 80,
+        "priority": "A",
+        "matches": [
+          "docker",
+          "python",
+          "langchain",
+          "rag",
+          "llm",
+          "sql"
+        ],
+        "gaps": [],
+        "reason": "공고와 프로필의 확인된 기술·지역·경력·학력 조건을 비교한 규칙 점수. 합격 확률 아님.",
+        "uncertainties": [
+          "salary"
+        ]
+      },
+      "job-9bce96d04fce8a8e9773": {
+        "eligible": true,
+        "score": 75,
+        "priority": "B",
+        "matches": [
+          "rag",
+          "llm",
+          "자동화"
+        ],
+        "gaps": [],
+        "reason": "공고와 프로필의 확인된 기술·지역·경력·학력 조건을 비교한 규칙 점수. 합격 확률 아님.",
+        "uncertainties": [
+          "salary"
+        ]
+      },
+      "job-2629a5e880b8a3780cf7": {
+        "eligible": true,
+        "score": 65,
+        "priority": "B",
+        "matches": [
+          "python",
+          "rag",
+          "llm"
+        ],
+        "gaps": [],
+        "reason": "공고와 프로필의 확인된 기술·지역·경력·학력 조건을 비교한 규칙 점수. 합격 확률 아님.",
+        "uncertainties": [
+          "salary"
+        ]
+      },
+      "job-406df5892c5079e88c39": {
+        "eligible": true,
+        "score": 65,
+        "priority": "B",
+        "matches": [
+          "typescript",
+          "python",
+          "rag",
+          "llm",
+          "sql"
+        ],
+        "gaps": [],
+        "reason": "공고와 프로필의 확인된 기술·지역·경력·학력 조건을 비교한 규칙 점수. 합격 확률 아님.",
+        "uncertainties": [
+          "salary"
+        ]
+      },
+      "job-a233c9394c793f91419c": {
+        "eligible": true,
+        "score": 85,
+        "priority": "A",
+        "matches": [
+          "next.js",
+          "postgresql",
+          "fastapi",
+          "sql",
+          "자동화"
+        ],
+        "gaps": [],
+        "reason": "공고와 프로필의 확인된 기술·지역·경력·학력 조건을 비교한 규칙 점수. 합격 확률 아님.",
+        "uncertainties": [
+          "salary"
+        ]
+      },
+      "job-7c471cc978bf34f7df42": {
+        "eligible": true,
+        "score": 75,
+        "priority": "B",
+        "matches": [
+          "python",
+          "rag",
+          "llm"
+        ],
+        "gaps": [],
+        "reason": "공고와 프로필의 확인된 기술·지역·경력·학력 조건을 비교한 규칙 점수. 합격 확률 아님.",
+        "uncertainties": [
+          "salary"
+        ]
       }
     },
     "scans": [
+      {
+        "at": "2026-12-18T09:05:35.423+09:00",
+        "status": "partial",
+        "added": 7,
+        "updated": 5,
+        "attemptedChannels": 14,
+        "remoteSearches": 14
+      },
       {
         "at": "2026-12-17T09:05:45.497+09:00",
         "status": "partial",
