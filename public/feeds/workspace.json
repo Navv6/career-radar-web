@@ -3003,6 +3003,100 @@
           "Spring",
           "Azure"
         ]
+      },
+      {
+        "id": "job-d7b7e25fad21c49466ea",
+        "company": "칼라비",
+        "title": "[이커머스] AI-Native Product Engineer",
+        "role": "AI-Native Product Engineer · 커머스 운영 자동화",
+        "url": "https://calabii.com/careers/ai-native-product-engineer",
+        "location": "서울 송파구 중대로 24 올림픽훼밀리타운 (대면 근무)",
+        "experience": "경력 구분 무관. 처음부터 끝까지 기능을 만들어 운영한 경험 필요",
+        "education": "학력 요건 미기재",
+        "employment": "정규직",
+        "salary": null,
+        "salaryMin": null,
+        "salaryMax": null,
+        "published": null,
+        "verified": "2026-12-19",
+        "deadline": null,
+        "dateNote": "마감일과 게시일은 공식 원문 미기재",
+        "availability": "모집중",
+        "duties": "커머스 운영 데이터 연동, 고객-facing 제품 개발, Python 업무 자동화 및 LLM 에이전트 워크플로 구축.",
+        "requirements": "제품 또는 기능의 구현·운영, 로그 기반 디버깅, GitHub와 프로젝트, 직접 구성한 AI 개발 환경의 설명과 증빙.",
+        "preferred": "Claude Code·Cursor, Next.js·Supabase·Vercel 운영, WordPress/PHP, 커머스 도메인, LLM 에이전트.",
+        "evidence": "기업 공식 목록의 열린 자리 링크와 직무 상세의 사람인 지원 경로를 확인.",
+        "sourceLevel": "공식 원문",
+        "tags": [
+          "AI Native",
+          "Product Engineer",
+          "Agentic Coding",
+          "Context Engineering",
+          "Harness Engineering",
+          "Next.js",
+          "Supabase",
+          "Python",
+          "LLM",
+          "AX"
+        ],
+        "sources": [
+          {
+            "label": "칼라비 공식 채용",
+            "url": "https://calabii.com/careers/ai-native-product-engineer"
+          },
+          {
+            "label": "칼라비 공식 채용 목록 및 주소",
+            "url": "https://calabii.com/careers"
+          },
+          {
+            "label": "사람인 지원 페이지",
+            "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=53211263"
+          }
+        ]
+      },
+      {
+        "id": "job-63d4c91e06b74f092f54",
+        "company": "앤서",
+        "title": "소프트웨어 엔지니어",
+        "role": "AI 제품 · 에이전트 기반 소프트웨어 엔지니어링",
+        "url": "https://www.answer.global/kr/about/careers/software-engineer",
+        "location": "서울 서초구 사임당로 171 EWR빌딩 4층 (대면 근무)",
+        "experience": "최소 연차 미기재",
+        "education": "학력 요건 미기재",
+        "employment": "정규직",
+        "salary": null,
+        "salaryMin": null,
+        "salaryMax": null,
+        "published": null,
+        "verified": "2026-12-19",
+        "deadline": null,
+        "dateNote": "게시일·마감일 미기재, 보상 협의",
+        "availability": "모집중",
+        "duties": "AI 검색에서의 브랜드 노출·인용을 분석하는 제품 개발. 에이전트가 작성한 기능 및 수정 사항을 검증하고 서비스 운영과 인프라 문제를 해결.",
+        "requirements": "JavaScript·Python·Next.js·PostgreSQL·AWS·SQL 환경에서 제품 및 운영 문제 해결.",
+        "preferred": "SQL 데이터 탐색, 운영 장애 또는 데이터 문제 대응, 소규모 팀에서의 다기능 개발.",
+        "evidence": "기업 공식 채용 목록 및 직무 상세에 진행 중으로 표기하고 지원 방법 안내.",
+        "sourceLevel": "공식 원문",
+        "tags": [
+          "AI Native",
+          "Agentic Coding",
+          "검증",
+          "Product Engineer",
+          "Python",
+          "Next.js",
+          "AWS",
+          "PostgreSQL"
+        ],
+        "sources": [
+          {
+            "label": "앤서 공식 채용",
+            "url": "https://www.answer.global/kr/about/careers/software-engineer"
+          },
+          {
+            "label": "앤서 공식 채용 목록",
+            "url": "https://www.answer.global/kr/about/careers"
+          }
+        ]
       }
     ],
     "user": {
@@ -4215,9 +4309,49 @@
         "uncertainties": [
           "salary"
         ]
+      },
+      "job-d7b7e25fad21c49466ea": {
+        "eligible": true,
+        "score": 80,
+        "priority": "A",
+        "matches": [
+          "next.js",
+          "python",
+          "llm",
+          "자동화"
+        ],
+        "gaps": [],
+        "reason": "공고와 프로필의 확인된 기술·지역·경력·학력 조건을 비교한 규칙 점수. 합격 확률 아님.",
+        "uncertainties": [
+          "salary"
+        ]
+      },
+      "job-63d4c91e06b74f092f54": {
+        "eligible": true,
+        "score": 70,
+        "priority": "B",
+        "matches": [
+          "next.js",
+          "postgresql",
+          "python",
+          "sql"
+        ],
+        "gaps": [],
+        "reason": "공고와 프로필의 확인된 기술·지역·경력·학력 조건을 비교한 규칙 점수. 합격 확률 아님.",
+        "uncertainties": [
+          "salary"
+        ]
       }
     },
     "scans": [
+      {
+        "at": "2026-12-19T21:01:22.738+09:00",
+        "status": "partial",
+        "added": 2,
+        "updated": 0,
+        "attemptedChannels": 14,
+        "remoteSearches": 14
+      },
       {
         "at": "2026-12-19T09:00:38.916+09:00",
         "status": "partial",
