@@ -2208,14 +2208,14 @@
         "salaryMin": null,
         "salaryMax": null,
         "published": null,
-        "verified": "2026-12-18",
-        "deadline": "2026-12-19 23:59 KST",
-        "dateNote": "사람인 접수는 12월 19일 23:59까지. 잡코리아 별도 접수 페이지에는 2027년 1월 18일로 표기되어 사람인 접수 기준을 사용.",
+        "verified": "2026-12-20",
+        "deadline": "2027-01-18(잡코리아 별도 접수) / 사람인 접수 종료",
+        "dateNote": "사람인 2026-12-19 23:59 마감 및 지원 불가 확인. 잡코리아 별도 공고 접수기간은 2027-01-18까지이며 마감 표시 없음. 실제 지원은 잡코리아에서 확인.",
         "availability": "모집중",
         "duties": "고객 현업의 문제를 정의하고 LLM 기반 애플리케이션·에이전트로 해결책을 설계·구현.",
         "requirements": "프로덕션 코드 작성, LLM 앱·에이전트 구현 경험, 고객·현업과 협업하며 문제를 정의하고 실행하는 역량.",
         "preferred": "에이전트 워크플로, 온톨로지·지식 그래프, 제조·금융·공공 프로젝트, 코딩 에이전트 활용.",
-        "evidence": "사람인 접수란에 12월 19일 23:59 마감과 입사지원 방식 표시.",
+        "evidence": "사람인 원문은 접수 마감. 잡코리아 50400741 동일 AI FDE 직무 공개 접수기간 마감일 2027-01-18, 마감 표시 없음.",
         "sourceLevel": "원문 확인",
         "sources": [
           {
@@ -2438,13 +2438,13 @@
         "salaryMin": null,
         "salaryMax": null,
         "published": null,
-        "verified": "2026-12-18",
+        "verified": "2026-12-20",
         "deadline": "2026-12-19 23:59 KST",
-        "availability": "모집중",
+        "availability": "마감",
         "duties": "LLM·RAG·AI 에이전트 플랫폼 및 REST API 개발.",
         "requirements": "Python, FastAPI, RAG 파이프라인, 에이전트 프레임워크, Kubernetes, 코딩 에이전트 활용.",
         "preferred": "Neo4j·RDF/SPARQL, vLLM, 검색·생성 품질 평가, GPU 서빙.",
-        "evidence": "사람인 접수란에 12월 19일 23:59 마감과 입사지원 방식 표시.",
+        "evidence": "동일 rec_idx 55622597 사람인 원문에서 2026-12-19 23:59 기한과 접수마감·지원 불가를 확인.",
         "sourceLevel": "원문 확인",
         "tags": [
           "LLM",
@@ -3095,6 +3095,95 @@
           {
             "label": "앤서 공식 채용 목록",
             "url": "https://www.answer.global/kr/about/careers"
+          }
+        ]
+      },
+      {
+        "id": "job-85b4c780383336de0975",
+        "company": "미들턴",
+        "title": "현장 배치형 AI 엔지니어(FDE)",
+        "role": "FDE · 헬스케어 현장 AI · 온프레미스 AI 플랫폼",
+        "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55836719",
+        "location": "인천 미추홀구 경인로 421 한국투자증권 5층 (사람인 근무지). 송도는 기업 주소로 별도 표기.",
+        "experience": "사람인·잡코리아 경력무관(신입 포함). 원티드 별도 표기 1~5년. 공고 상세상 정부 R&D 과제 수행 경험 요구.",
+        "education": "학력무관",
+        "employment": "정규직",
+        "salary": null,
+        "salaryMin": null,
+        "salaryMax": null,
+        "published": null,
+        "verified": "2026-12-20",
+        "deadline": "채용시 마감(사람인) / 2027-01-14(잡코리아)",
+        "dateNote": "접수 시작 2026-12-14 (게시일 미확인). 급여 면접 후 결정.",
+        "availability": "모집중",
+        "duties": "현장 문제 정의부터 AI 솔루션 구현·설치·검증·패치까지 수행. 트랙은 의료 분석, NPU 최적화, 레이더·센서 임베디드, 온프레미스 AI 플랫폼으로 나뉨.",
+        "requirements": "정부 R&D 수행 경험, 직접 구현한 결과물과 본인 기여, AI 코딩 도구 활용, 실증·장애 대응 및 시험 결과 문서화.",
+        "evidence": "사람인 55836719에서 채용 시 마감 및 지원 버튼 확인. 잡코리아 별도 접수 2027-01-14까지 표기.",
+        "sourceLevel": "채용 플랫폼 원문 확인",
+        "tags": [
+          "FDE",
+          "Agentic Coding",
+          "Edge AI",
+          "MLOps",
+          "온프레미스",
+          "실증",
+          "자동화"
+        ],
+        "sources": [
+          {
+            "label": "사람인 원문",
+            "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55836719"
+          },
+          {
+            "label": "잡코리아 접수 원문",
+            "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50538993"
+          },
+          {
+            "label": "원티드 근무 지역·연차 별도 표기",
+            "url": "https://www.wanted.co.kr/wd/403497"
+          }
+        ]
+      },
+      {
+        "id": "job-0ff2beed2c684ea2dde5",
+        "company": "브이젠",
+        "title": "AI-native Developer [AI 네이티브 개발자]",
+        "role": "AI Native · 소프트웨어 개발 및 검증",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50466706",
+        "location": "서울 마포구 백범로31길 21 서울창업허브 (사람인 근무지 표기). 실제 배치 장소는 확인 필요.",
+        "experience": "잡코리아 경력 1년 이상 표기. 세부 요강에 풀스택 또는 백엔드 경력 1년 이상이 우대 항목으로도 표기되어 적용 기준은 확인 필요.",
+        "education": "학력무관 (사람인)",
+        "employment": "정규직, 수습 3개월",
+        "salary": null,
+        "salaryMin": null,
+        "salaryMax": null,
+        "published": null,
+        "verified": "2026-12-20",
+        "deadline": "2027-01-01(잡코리아) / 2026-12-28 23:59 KST(사람인)",
+        "dateNote": "게시일 및 연봉 금액 미공개. 마감일은 플랫폼별 별도 접수 기준.",
+        "availability": "모집중",
+        "duties": "AI 서비스 개발과 AI 도구를 활용한 유지보수.",
+        "requirements": "Claude Code·Codex 등 AI 코딩 도구로 서비스를 만든 경험, 프런트엔드·백엔드 기본 이해, 배포 링크나 GitHub 등 구현 결과 제출.",
+        "preferred": "Harness·루프·그래프를 활용한 품질 개선, 풀스택·백엔드 경험, 오픈 모델 개발 경험.",
+        "evidence": "잡코리아 50466706에서 2027-01-01까지 즉시지원 버튼 확인. 사람인 별도 접수는 2026-12-28 23:59로 표시.",
+        "sourceLevel": "채용 플랫폼 원문 확인",
+        "tags": [
+          "AI Native",
+          "Claude Code",
+          "Codex",
+          "Harness Engineering",
+          "풀스택",
+          "백엔드",
+          "제품 구현"
+        ],
+        "sources": [
+          {
+            "label": "잡코리아 원문",
+            "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50466706"
+          },
+          {
+            "label": "사람인 원문",
+            "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55428575"
           }
         ]
       }
@@ -4341,9 +4430,39 @@
         "uncertainties": [
           "salary"
         ]
+      },
+      "job-85b4c780383336de0975": {
+        "eligible": true,
+        "score": 70,
+        "priority": "B",
+        "matches": [],
+        "gaps": [],
+        "reason": "공고와 프로필의 확인된 기술·지역·경력·학력 조건을 비교한 규칙 점수. 합격 확률 아님.",
+        "uncertainties": [
+          "salary"
+        ]
+      },
+      "job-0ff2beed2c684ea2dde5": {
+        "eligible": true,
+        "score": 60,
+        "priority": "B",
+        "matches": [],
+        "gaps": [],
+        "reason": "공고와 프로필의 확인된 기술·지역·경력·학력 조건을 비교한 규칙 점수. 합격 확률 아님.",
+        "uncertainties": [
+          "salary"
+        ]
       }
     },
     "scans": [
+      {
+        "at": "2026-12-20T09:05:45.907+09:00",
+        "status": "partial",
+        "added": 2,
+        "updated": 2,
+        "attemptedChannels": 14,
+        "remoteSearches": 14
+      },
       {
         "at": "2026-12-19T21:01:22.738+09:00",
         "status": "partial",
