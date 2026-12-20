@@ -3186,6 +3186,121 @@
             "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55428575"
           }
         ]
+      },
+      {
+        "id": "job-e86f4f76a36c1a8ed690",
+        "company": "한국에이아이통신",
+        "title": "AI 음성·통신 백엔드 개발자",
+        "role": "AI 백엔드 · 음성 AI · 통신 서비스",
+        "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55881467",
+        "location": "서울 관악구 관악로 195 관악위버폴리스",
+        "experience": "경력무관(신입 포함). 백엔드 실무 또는 그에 준하는 프로젝트 경험 요구",
+        "education": "학력무관",
+        "employment": "정규직",
+        "salary": "공고 제목은 연봉 5,000만원 이상, 급여란은 연 5,000만원(주 40시간)으로 표기",
+        "salaryMin": 5000,
+        "salaryMax": null,
+        "published": null,
+        "verified": "2026-12-20",
+        "deadline": "2027-01-17 23:59 KST",
+        "availability": "모집중",
+        "duties": "AI 음성·통신 서비스의 백엔드 및 외부 연동 개발.",
+        "requirements": "Node.js/TypeScript 또는 Python, 관계형 DB 설계·REST API 개발, AWS 등 클라우드 배포·운영 경험.",
+        "preferred": "STT·TTS·LLM 응용 서비스, SIP·RTP·WebRTC·VoIP, 실시간 처리 또는 메시지 큐 경험.",
+        "evidence": "사람인 원문에서 2027-01-17 23:59 마감과 사람인 입사지원 확인.",
+        "sourceLevel": "채용 플랫폼 원문 확인",
+        "tags": [
+          "AI 백엔드",
+          "STT",
+          "TTS",
+          "LLM",
+          "Node.js",
+          "Python",
+          "WebRTC"
+        ],
+        "sources": [
+          {
+            "label": "사람인 원문",
+            "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55881467"
+          }
+        ]
+      },
+      {
+        "id": "job-40fbaf87eb0f75724f0c",
+        "company": "맥킨리라이스",
+        "title": "[레드롭 AI] AI Agent Engineer (Junior)",
+        "role": "AI Application Engineer · Agentic Engineer",
+        "url": "https://www.wanted.co.kr/wd/402678",
+        "location": "서울 강남구 테헤란로26길 14, 위워크 역삼점 2호점 13층",
+        "experience": "신입 지원 가능. 개인·사이드 프로젝트, 오픈소스, 해커톤 결과물 인정.",
+        "education": "원티드 공개 공고의 학력·연차 제한 없음",
+        "employment": "정규직(별도 대학 채용 안내에 3개월 수습 명시)",
+        "salary": null,
+        "salaryMin": null,
+        "salaryMax": null,
+        "published": null,
+        "verified": "2026-12-20",
+        "deadline": "상시채용",
+        "availability": "모집중",
+        "duties": "LLM 성능·비용·응답 속도를 비교하고 PoC를 검증한 뒤 에이전트 기능을 구현·배포. 프롬프트·도구·워크플로 설계와 결과 품질 개선.",
+        "requirements": "Python 또는 TypeScript 구현물, LLM API 서비스 개발, 프롬프트·컨텍스트·함수 호출 이해, AI 생성 코드 검토·수정, 영어 기술 문서 독해 및 기술 토론.",
+        "evidence": "원티드 공개 상세에 상시채용 및 지원 조건 확인. 대학 대상 안내에서 채용시 마감 및 정규직 확인.",
+        "sourceLevel": "채용 플랫폼 원문 확인",
+        "tags": [
+          "AI Agent",
+          "Tool Calling",
+          "LLM 평가",
+          "Context Engineering",
+          "Agentic Coding",
+          "Python",
+          "TypeScript"
+        ],
+        "sources": [
+          {
+            "label": "원티드 공개 공고",
+            "url": "https://www.wanted.co.kr/wd/402678"
+          },
+          {
+            "label": "연세대 첨단컴퓨팅학부 채용 안내",
+            "url": "https://ai.yonsei.ac.kr/csai/board/jobInfo.do"
+          }
+        ]
+      },
+      {
+        "id": "job-61049e8fc3b91deba79f",
+        "company": "베링랩",
+        "title": "[인턴] AI Product Engineer (Full-Stack)",
+        "role": "AI Product Engineer · 음성 AI · RAG",
+        "url": "https://www.wanted.co.kr/wd/404126",
+        "location": "서울 영등포구 의사당대로 83, 4층 105호",
+        "experience": "신입 인턴, 6개월 이상 근무 필수",
+        "education": "관련 전공 또는 그에 준하는 개발 경험 인정",
+        "employment": "6개월 정규직 전환형 인턴",
+        "salary": null,
+        "salaryMin": null,
+        "salaryMax": null,
+        "published": null,
+        "verified": "2026-12-20",
+        "deadline": "상시채용",
+        "availability": "모집중",
+        "duties": "Python 기반 에이전트로 번역·법률문서 업무 자동화. 음성 인식·번역·요약 파이프라인과 RAG를 구축하고 LLM·STT의 성능을 평가.",
+        "requirements": "6개월 이상 근무 가능, 관련 전공 또는 이에 준하는 개발 경험, 워크플로 자동화 및 AI 제품 구현에 대한 관심.",
+        "evidence": "원티드 상세에서 상시채용, 6개월 인턴, 정규직 전환형 및 근무지 확인.",
+        "sourceLevel": "채용 플랫폼 원문 확인",
+        "tags": [
+          "AI Product Engineer",
+          "Python",
+          "LLM",
+          "RAG",
+          "STT",
+          "Agent Orchestration"
+        ],
+        "sources": [
+          {
+            "label": "원티드 원문",
+            "url": "https://www.wanted.co.kr/wd/404126"
+          }
+        ]
       }
     ],
     "user": {
@@ -4452,9 +4567,62 @@
         "uncertainties": [
           "salary"
         ]
+      },
+      "job-e86f4f76a36c1a8ed690": {
+        "eligible": true,
+        "score": 90,
+        "priority": "A",
+        "matches": [
+          "typescript",
+          "node",
+          "python",
+          "llm"
+        ],
+        "gaps": [],
+        "reason": "공고와 프로필의 확인된 기술·지역·경력·학력 조건을 비교한 규칙 점수. 합격 확률 아님.",
+        "uncertainties": []
+      },
+      "job-40fbaf87eb0f75724f0c": {
+        "eligible": true,
+        "score": 65,
+        "priority": "B",
+        "matches": [
+          "typescript",
+          "python",
+          "llm"
+        ],
+        "gaps": [],
+        "reason": "공고와 프로필의 확인된 기술·지역·경력·학력 조건을 비교한 규칙 점수. 합격 확률 아님.",
+        "uncertainties": [
+          "salary"
+        ]
+      },
+      "job-61049e8fc3b91deba79f": {
+        "eligible": true,
+        "score": 70,
+        "priority": "B",
+        "matches": [
+          "python",
+          "rag",
+          "llm",
+          "자동화"
+        ],
+        "gaps": [],
+        "reason": "공고와 프로필의 확인된 기술·지역·경력·학력 조건을 비교한 규칙 점수. 합격 확률 아님.",
+        "uncertainties": [
+          "salary"
+        ]
       }
     },
     "scans": [
+      {
+        "at": "2026-12-20T21:05:09.470+09:00",
+        "status": "partial",
+        "added": 3,
+        "updated": 0,
+        "attemptedChannels": 14,
+        "remoteSearches": 14
+      },
       {
         "at": "2026-12-20T09:05:45.907+09:00",
         "status": "partial",
