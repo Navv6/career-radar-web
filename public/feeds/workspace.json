@@ -895,11 +895,11 @@
         "salaryMin": null,
         "salaryMax": null,
         "published": null,
-        "verified": "2026-11-30",
+        "verified": "2026-12-21",
         "deadline": "상시채용",
         "dateNote": "원 게시일 미확인. 원문 접수 시작일 2026-10-27.",
-        "availability": "모집중",
-        "evidence": "잡코리아 원문 모집요강에서 FDE·신입·학력무관·정규직 및 분당 근무, 접수기간 상시채용 확인. 상세 개발 업무 본문은 미확인.",
+        "availability": "마감",
+        "evidence": "잡코리아 동일 공고 50252706의 마감 안내를 확인. 집계에서도 마감 표시.",
         "sourceLevel": "채용 플랫폼 원문",
         "tags": [
           "FDE",
@@ -3389,6 +3389,119 @@
             "url": "https://m.jobkorea.co.kr/Recruit/GI_Read/50239328"
           }
         ]
+      },
+      {
+        "id": "job-df221221b6793623b3bd",
+        "company": "리소리우스",
+        "title": "AI Agent Engineer (LLM 기반 Multi-agent 개발)",
+        "role": "AI Agent Engineer · 멀티에이전트 오케스트레이션 · Knowledge Graph",
+        "url": "https://career.rememberapp.co.kr/job/posting/360984",
+        "location": "서울 종로구 대학로 116, 4층",
+        "experience": "경력무관. 다단계 LLM 에이전트 구현 경험 필요",
+        "education": "학력무관",
+        "employment": "정규직(수습 3개월)",
+        "salary": null,
+        "salaryMin": null,
+        "salaryMax": null,
+        "published": null,
+        "verified": "2026-12-21",
+        "deadline": "채용 시 마감",
+        "availability": "모집중",
+        "duties": "연구용 멀티에이전트의 역할·소통·실행 흐름 설계, 문헌 탐색 및 데이터 분석 도구 연결, Knowledge Graph 연계 및 재현 가능한 평가·회귀 검증.",
+        "requirements": "Python으로 에이전트 및 평가 코드 작성, tool calling·structured output·context management 구현, 외부 도구와 데이터 연동, 실행 기록 분석.",
+        "preferred": "Agent orchestration·harness, checkpoint와 재개, RAG·reranking, Knowledge Graph, 연구 실험과 평가 데이터 운영.",
+        "evidence": "리멤버 단독 공고 360984에서 간편 지원하기, 학력·경력 무관, 정규직 및 채용시 마감 확인. 기존 연구 Harness 공고 360985와 지원 페이지 및 핵심 책임 범위가 다름.",
+        "sourceLevel": "채용 플랫폼 원문 확인",
+        "tags": [
+          "LLM",
+          "Multi-agent",
+          "Agent orchestration",
+          "Harness Engineering",
+          "RAG",
+          "Knowledge Graph",
+          "Python"
+        ],
+        "sources": [
+          {
+            "label": "채용 공고 원문",
+            "url": "https://career.rememberapp.co.kr/job/posting/360984"
+          }
+        ]
+      },
+      {
+        "id": "job-84766321263acc4b8a5f",
+        "company": "이루비",
+        "title": "제조 AI Forward Deployed Engineer (FDE) / 초기 멤버",
+        "role": "AI FDE · 제조 AX",
+        "url": "https://m.jobkorea.co.kr/Recruit/GI_Read/50471154",
+        "location": "서울 성동구 광나루로 286 아인빌딩 9층 29호. 고객 현장 주소 미기재",
+        "experience": "경력무관(신입 포함)",
+        "education": "학력무관",
+        "employment": "정규직(잡코리아 수습 3개월)",
+        "salary": "잡코리아 연봉 3,000만~4,000만원(면접 후 결정). 사람인 면접 후 결정.",
+        "salaryMin": 3000,
+        "salaryMax": 4000,
+        "published": null,
+        "verified": "2026-12-21",
+        "deadline": "상시채용(잡코리아) / 2027-01-01 23:59 KST(사람인)",
+        "availability": "모집중",
+        "duties": "제조 AI 현장 배치형 엔지니어로 초기 팀에 합류. 공개 텍스트에서 세부 과업과 기술 스택 미확인.",
+        "evidence": "잡코리아 50471154 즉시지원 및 사람인 55731518 온라인 접수 확인. 기존 비전 AI·로봇 자동화 공고는 별도 제목과 공고 번호 50521308.",
+        "sourceLevel": "채용 플랫폼 원문 확인",
+        "tags": [
+          "FDE",
+          "제조 AI",
+          "AX"
+        ],
+        "sources": [
+          {
+            "label": "잡코리아 원문",
+            "url": "https://m.jobkorea.co.kr/Recruit/GI_Read/50471154"
+          },
+          {
+            "label": "사람인 별도 접수 원문",
+            "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55731518"
+          }
+        ]
+      },
+      {
+        "id": "job-317748d1e06a5569d7fb",
+        "company": "브레인크루",
+        "title": "[Braincrew] Product Engineer (Full stack)",
+        "role": "AI Product Engineer · 풀스택 · 현업 AI 솔루션",
+        "url": "https://www.rallit.com/positions/10326/braincrew-product-engineer-full-stack",
+        "location": "경기 성남시 분당구 정자로 2",
+        "experience": "최소 연차 미기재. 서비스 수준 프로젝트의 개발·운영 경험 요구.",
+        "education": "학력 요건 미기재",
+        "employment": "공고 텍스트에서 고용형태 미확인",
+        "salary": null,
+        "salaryMin": null,
+        "salaryMax": null,
+        "published": null,
+        "verified": "2026-12-21",
+        "deadline": "채용 시 마감",
+        "availability": "모집중",
+        "duties": "고객 요구를 AI 솔루션으로 구현하고 클라우드·온프레미스 배포, 운영 모니터링과 배포 자동화 수행.",
+        "requirements": "Python·Java·JavaScript 중 하나 이상의 서비스 개발·운영 경험, 웹 설계·구현, 기술 의사결정 문서화 및 협업.",
+        "preferred": "Dify·n8n·LangGraph 에이전트 워크플로, CI/CD, 서비스 확장성 개선. Claude Code 또는 Codex 지원.",
+        "evidence": "랠릿 공고 상세에서 지원하기와 채용 시 마감 확인. 기업 상세 링크는 별도 공개 ATS로 리디렉션되나 ATS 본문 접근 실패. 기존 브레인크루 Agent Engineer 제외 항목과 별도 직무 제목.",
+        "sourceLevel": "채용 플랫폼 원문 확인",
+        "tags": [
+          "Product Engineer",
+          "풀스택",
+          "AI 솔루션",
+          "온프레미스",
+          "CI/CD",
+          "LangGraph",
+          "Claude Code",
+          "Codex"
+        ],
+        "sources": [
+          {
+            "label": "채용 공고 원문",
+            "url": "https://www.rallit.com/positions/10326/braincrew-product-engineer-full-stack"
+          }
+        ]
       }
     ],
     "user": {
@@ -3768,15 +3881,8 @@
         "reason": "target_location_not_verified"
       },
       "job-57db0462f8306683c0ff": {
-        "eligible": true,
-        "score": 70,
-        "priority": "B",
-        "matches": [],
-        "gaps": [],
-        "reason": "공고와 프로필의 확인된 기술·지역·경력·학력 조건을 비교한 규칙 점수. 합격 확률 아님.",
-        "uncertainties": [
-          "salary"
-        ]
+        "eligible": false,
+        "reason": "target_location_not_verified"
       },
       "job-f35c0452296f2e50ee81": {
         "eligible": true,
@@ -4743,9 +4849,57 @@
       "5f6b85f8-d943-43e1-9692-711ebc66e6d5": {
         "eligible": false,
         "reason": "target_role_not_verified"
+      },
+      "job-df221221b6793623b3bd": {
+        "eligible": true,
+        "score": 75,
+        "priority": "B",
+        "matches": [
+          "python",
+          "rag",
+          "llm"
+        ],
+        "gaps": [],
+        "reason": "공고와 프로필의 확인된 기술·지역·경력·학력 조건을 비교한 규칙 점수. 합격 확률 아님.",
+        "uncertainties": [
+          "salary"
+        ]
+      },
+      "job-84766321263acc4b8a5f": {
+        "eligible": true,
+        "score": 65,
+        "priority": "B",
+        "matches": [
+          "제조"
+        ],
+        "gaps": [],
+        "reason": "공고와 프로필의 확인된 기술·지역·경력·학력 조건을 비교한 규칙 점수. 합격 확률 아님.",
+        "uncertainties": []
+      },
+      "job-317748d1e06a5569d7fb": {
+        "eligible": true,
+        "score": 50,
+        "priority": "C",
+        "matches": [
+          "python",
+          "자동화"
+        ],
+        "gaps": [],
+        "reason": "공고와 프로필의 확인된 기술·지역·경력·학력 조건을 비교한 규칙 점수. 합격 확률 아님.",
+        "uncertainties": [
+          "salary"
+        ]
       }
     },
     "scans": [
+      {
+        "at": "2026-12-21T21:05:03.374+09:00",
+        "status": "partial",
+        "added": 3,
+        "updated": 1,
+        "attemptedChannels": 14,
+        "remoteSearches": 14
+      },
       {
         "at": "2026-12-21T09:04:36.843+09:00",
         "status": "partial",
