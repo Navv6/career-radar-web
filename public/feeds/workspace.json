@@ -1451,13 +1451,13 @@
         "salaryMin": 3000,
         "salaryMax": 3000,
         "published": null,
-        "verified": "2026-12-05",
-        "deadline": "2027-01-02 23:59 KST",
+        "verified": "2026-12-22",
+        "deadline": "2026-12-21 14:24 KST",
         "dateNote": "원문 접수 시작 2026-12-03 17:00; 게시일과 구분하여 published는 null",
-        "availability": "모집중",
+        "availability": "마감",
         "duties": "공고 제목상 이커머스 자동화 개발; 세부 업무 본문은 확인 범위 제한.",
         "requirements": "AI 도구로 코드를 작성하고 프로젝트를 수행한 경험, AI 활용 관심, 이커머스 개발 경험 요구.",
-        "evidence": "검색 결과의 모바일 개별 원문을 직접 열어 2027-01-02 마감과 입사지원 버튼 확인. 단축 URL 열기는 실패했으나 검색 반환 URL은 정상 조회.",
+        "evidence": "동일 사람인 공고에 마감되었다는 안내와 실제 종료 시각 2026-12-21 14:24가 표시됨.",
         "sourceLevel": "채용 플랫폼 원문 확인",
         "tags": [
           "AI",
@@ -1790,18 +1790,18 @@
         "location": "서울 강남구 압구정 지정 사무실",
         "experience": "신입 이상",
         "education": "열람한 원티드 원문 학력요건 미기재",
-        "employment": "계약직 6개월, 성과에 따라 연장",
+        "employment": "정규직(원티드 403144) 또는 계약직 6개월(원티드 402615, 성과에 따라 연장)",
         "salary": null,
         "salaryMin": null,
         "salaryMax": null,
         "published": null,
-        "verified": "2026-12-10",
+        "verified": "2026-12-22",
         "deadline": "2026-12-24",
         "dateNote": "열람한 원문에서 게시일 미확인",
         "availability": "모집중",
         "duties": "패션 MD의 시즌 계획을 지원하는 에이전트와 온톨로지 구현, 응답 평가 및 지식 갱신 기능을 사내 워크스페이스에 배포.",
         "requirements": "코딩 에이전트 기반 제품 개발과 결과 검증, Python·SQL 기반 LLM 에이전트 또는 RAG 운영 경험.",
-        "evidence": "원문에서 신입 이상, 계약직 6개월, 서울 근무, 2026-12-24 마감 확인. 마감 안내 없음.",
+        "evidence": "원티드 양 공고의 MD 플랜·온톨로지·자가 개선 업무, 주소, 12월 24일 마감 일치. 그룹바이는 동일 직무의 정규직·계약직 협의 표기.",
         "sourceLevel": "플랫폼 원문 확인",
         "tags": [
           "Agentic AI",
@@ -1813,8 +1813,12 @@
         ],
         "sources": [
           {
-            "label": "원티드 원문",
+            "label": "원티드 계약직 원문",
             "url": "https://www.wanted.co.kr/wd/402615"
+          },
+          {
+            "label": "원티드 정규직 원문",
+            "url": "https://www.wanted.co.kr/wd/403144"
           }
         ]
       },
@@ -2722,13 +2726,14 @@
         "salaryMin": null,
         "salaryMax": null,
         "published": null,
-        "verified": "2026-12-18",
-        "deadline": "공식 마감 미기재. 사람인·원티드 2026-12-21(사람인 23:59), 잡코리아 2027-01-14로 상충",
+        "verified": "2026-12-22",
+        "deadline": "공식 마감일 미기재. 잡코리아 2026-12-28. 사람인·원티드 직전 기록 2026-12-21.",
+        "dateNote": "기업 채용 상세는 채용중. 잡코리아 접수 화면은 즉시지원과 12월 28일 마감 표시. 이번 확인에서 사람인 상세 접근 불가.",
         "availability": "모집중",
         "duties": "커뮤니티와 AI 캐릭터 서비스의 웹·앱·백엔드 기능을 만들고 운영. AI 코딩 도구를 개발과 검증에 활용.",
         "requirements": "실사용자가 있는 제품을 기획부터 배포까지 완성한 경험. AI 생성 코드의 동작 설명, 디버깅, 로그·테스트 활용.",
         "preferred": "에이전트 오케스트레이션, 하네스·워크플로우, TypeScript 풀스택과 운영 데이터 개선 경험.",
-        "evidence": "공식 페이지 채용중 및 지원 방법 확인. 원티드·사람인과 잡코리아의 날짜가 다름.",
+        "evidence": "기업 공식 원문에 채용중 표시, 잡코리아 동일 공고에는 2026-12-28 마감과 즉시지원 표시.",
         "sourceLevel": "기업 공식 채용 원문",
         "tags": [
           "AI Native",
@@ -3502,6 +3507,83 @@
             "url": "https://www.rallit.com/positions/10326/braincrew-product-engineer-full-stack"
           }
         ]
+      },
+      {
+        "id": "job-894fed4d61713e9b7cfa",
+        "company": "레브잇",
+        "title": "[키링] Product Engineer Internship (AI & Data)",
+        "role": "AI Product Engineer · LLM 쇼핑 에이전트 · 데이터 엔지니어링",
+        "url": "https://groupby.kr/positions/14054",
+        "location": "서울 관악구 남부순환로 1836 호산빌딩 7~8층, 상주",
+        "experience": "경력무관(캐치 공고 표기)",
+        "education": "학력무관(캐치 공고 표기)",
+        "employment": "인턴 3개월(기간 협의 가능, 정규직 전환 가능)",
+        "salary": "월 400만원(인턴)",
+        "salaryMin": null,
+        "salaryMax": null,
+        "published": null,
+        "verified": "2026-12-22",
+        "deadline": "채용 시 마감(캐치 공고 표기)",
+        "dateNote": "그룹바이 원문 게시일 미확인",
+        "availability": "모집중",
+        "duties": "LLM 쇼핑 에이전트에 필요한 상품 카탈로그 구축, 상품 속성 추출·구조화, 데이터 파이프라인과 제품 기능 개발",
+        "requirements": "문제를 논리적으로 정의하고 빠르게 학습하며 제품 문제를 주도적으로 해결하는 역량",
+        "evidence": "그룹바이 공고에 지원하기가 표시되고 상주 주소, 3개월 인턴 및 월 400만원 조건이 명시됨.",
+        "tags": [
+          "LLM",
+          "AI Agent",
+          "Product Engineer",
+          "데이터 엔지니어링"
+        ],
+        "sources": [
+          {
+            "label": "그룹바이 공고 원문",
+            "url": "https://groupby.kr/positions/14054"
+          },
+          {
+            "label": "캐치 조건 대조",
+            "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/583732"
+          }
+        ]
+      },
+      {
+        "id": "job-7a73d3aae4b7131cbd42",
+        "company": "크레토비(CREATOBI)",
+        "title": "AX 빌더 (AI 개발자)",
+        "role": "AX · 풀스택 AI Application Engineer · SaaS 제품 개발",
+        "url": "https://www.rallit.com/positions/9952/ax-%EB%B9%8C%EB%8D%94-ai-%EA%B0%9C%EB%B0%9C%EC%9E%90",
+        "location": "서울 관악구 관악로 144, 데스커베이스캠프 WITH NONCE. 고객 사업장 방문 포함.",
+        "experience": "직행 표기 4년 이하. 랠릿 원문에 최소 연차 미기재.",
+        "education": "학력무관(직행 표기)",
+        "employment": "정규직(직행 표기)",
+        "salary": "기본급 월 250만원 + AX 프로젝트·SaaS 매출 기준 성과 인센티브",
+        "salaryMin": null,
+        "salaryMax": null,
+        "published": null,
+        "verified": "2026-12-22",
+        "deadline": "채용 시 마감",
+        "availability": "모집중",
+        "duties": "고객 사업장 AX 적용, 반복 AX 흐름의 SaaS 제품화, 사내 자동화 파이프라인 구축·운영",
+        "requirements": "풀스택 개발, 배포부터 보안까지 관리한 경험, 배포된 포트폴리오",
+        "preferred": "콘텐츠 출연 가능, SaaS 수익 공유 참여",
+        "evidence": "랠릿 원문에 지원하기 및 채용 시 마감 표기. 월 기본급과 현장 AX·SaaS 제품화 업무 확인.",
+        "tags": [
+          "AX",
+          "AI 개발",
+          "현업 자동화",
+          "풀스택",
+          "SaaS"
+        ],
+        "sources": [
+          {
+            "label": "랠릿 공고 원문",
+            "url": "https://www.rallit.com/positions/9952/ax-%EB%B9%8C%EB%8D%94-ai-%EA%B0%9C%EB%B0%9C%EC%9E%90"
+          },
+          {
+            "label": "직행 조건 대조",
+            "url": "https://zighang.com/recruitment/0f364178-8a4f-4a2a-b16e-1bc3a0d46380"
+          }
+        ]
       }
     ],
     "user": {
@@ -4087,15 +4169,8 @@
         ]
       },
       "job-34bd5b34f3bb18c9977c": {
-        "eligible": true,
-        "score": 65,
-        "priority": "B",
-        "matches": [
-          "자동화"
-        ],
-        "gaps": [],
-        "reason": "공고와 프로필의 확인된 기술·지역·경력·학력 조건을 비교한 규칙 점수. 합격 확률 아님.",
-        "uncertainties": []
+        "eligible": false,
+        "reason": "target_location_not_verified"
       },
       "job-7595d6a6132f94335a31": {
         "eligible": true,
@@ -4226,20 +4301,8 @@
         ]
       },
       "job-d12a4b47dc21a86d54ae": {
-        "eligible": true,
-        "score": 70,
-        "priority": "B",
-        "matches": [
-          "python",
-          "rag",
-          "llm",
-          "sql"
-        ],
-        "gaps": [],
-        "reason": "공고와 프로필의 확인된 기술·지역·경력·학력 조건을 비교한 규칙 점수. 합격 확률 아님.",
-        "uncertainties": [
-          "salary"
-        ]
+        "eligible": false,
+        "reason": "target_location_not_verified"
       },
       "job-15835204a09079ec459e": {
         "eligible": true,
@@ -4569,17 +4632,8 @@
         "reason": "target_role_not_verified"
       },
       "job-1afee1a12895bba1772d": {
-        "eligible": true,
-        "score": 55,
-        "priority": "C",
-        "matches": [
-          "typescript"
-        ],
-        "gaps": [],
-        "reason": "공고와 프로필의 확인된 기술·지역·경력·학력 조건을 비교한 규칙 점수. 합격 확률 아님.",
-        "uncertainties": [
-          "salary"
-        ]
+        "eligible": false,
+        "reason": "target_role_not_verified"
       },
       "job-3d5a7848323d0fb50bfb": {
         "eligible": true,
@@ -4889,9 +4943,39 @@
         "uncertainties": [
           "salary"
         ]
+      },
+      "job-894fed4d61713e9b7cfa": {
+        "eligible": true,
+        "score": 65,
+        "priority": "B",
+        "matches": [
+          "llm"
+        ],
+        "gaps": [],
+        "reason": "공고와 프로필의 확인된 기술·지역·경력·학력 조건을 비교한 규칙 점수. 합격 확률 아님.",
+        "uncertainties": []
+      },
+      "job-7a73d3aae4b7131cbd42": {
+        "eligible": true,
+        "score": 55,
+        "priority": "C",
+        "matches": [
+          "자동화"
+        ],
+        "gaps": [],
+        "reason": "공고와 프로필의 확인된 기술·지역·경력·학력 조건을 비교한 규칙 점수. 합격 확률 아님.",
+        "uncertainties": []
       }
     },
     "scans": [
+      {
+        "at": "2026-12-22T09:05:48.000+09:00",
+        "status": "partial",
+        "added": 2,
+        "updated": 3,
+        "attemptedChannels": 14,
+        "remoteSearches": 14
+      },
       {
         "at": "2026-12-21T21:05:03.374+09:00",
         "status": "partial",
