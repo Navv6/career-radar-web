@@ -3584,6 +3584,168 @@
             "url": "https://zighang.com/recruitment/0f364178-8a4f-4a2a-b16e-1bc3a0d46380"
           }
         ]
+      },
+      {
+        "id": "job-4fadf54c39591fbc4f75",
+        "company": "코그니텀",
+        "title": "AI 데이터 분석가 / 지식 모델링 엔지니어 채용",
+        "role": "Knowledge Graph · 온톨로지 · Graph RAG · AI Application Engineer",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50539956",
+        "location": "서울 강서구 마곡중앙8로 14, 서울창업허브 엠플러스 6층",
+        "experience": "경력 무관",
+        "education": "학력 무관",
+        "employment": "정규직(수습 3개월) 또는 계약직(12개월), 잡코리아 표기",
+        "salary": null,
+        "salaryMin": null,
+        "salaryMax": null,
+        "published": null,
+        "verified": "2026-12-22",
+        "deadline": "2027-01-31",
+        "availability": "모집중",
+        "duties": "고객 도메인 지식 구조화, 문서의 지식그래프 변환, 온톨로지 기반 Hybrid RAG·Graph RAG 및 AI 에이전트 구현",
+        "requirements": "Python·SQL, 의미 기반 데이터 모델링, LLM 기본 이해 및 고객 업무 분석",
+        "preferred": "Neo4j·Cypher, Semantic Web 및 RAG 프로젝트",
+        "evidence": "잡코리아 즉시지원 및 1월 31일 마감 표기. 모바일 상세에서 주소·학력, 직행에서 세부 업무 대조.",
+        "tags": [
+          "Knowledge Graph",
+          "온톨로지",
+          "Graph RAG",
+          "LLM",
+          "Python",
+          "SQL"
+        ],
+        "sources": [
+          {
+            "label": "플랫폼 공고 원문",
+            "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50539956"
+          },
+          {
+            "label": "동일 공고 조건 대조",
+            "url": "https://zighang.com/recruitment/c2a493b1-a5d3-40c3-a5e3-5e0748bc7a02"
+          }
+        ]
+      },
+      {
+        "id": "job-28e9956fa77aa7317d4a",
+        "company": "테이텀",
+        "title": "Forward Deployed Engineer (AI Solution Architect)",
+        "role": "FDE · AI 솔루션 아키텍트 · AI 보안·거버넌스",
+        "url": "https://www.wanted.co.kr/wd/403940",
+        "location": "서울 강남구 테헤란로 238, 3층",
+        "experience": "신입 이상(원티드), 개발 또는 IT 인프라 실무 경험 요구",
+        "education": "원티드 미기재, 직행 학력 무관 표기",
+        "employment": "원티드 미기재, 동일 직무 직행에 계약직 표기(기간 미확인)",
+        "salary": null,
+        "salaryMin": null,
+        "salaryMax": null,
+        "published": null,
+        "verified": "2026-12-22",
+        "deadline": "2027-01-31(원티드)",
+        "availability": "모집중",
+        "duties": "고객사의 AI 도입 및 보안 요구 분석, PoC, 시스템 연동과 구축, 필요한 기능 직접 개발",
+        "requirements": "개발 또는 인프라 실무 경험, 클라우드·네트워크·OS 이해, 문서화와 고객 커뮤니케이션",
+        "preferred": "솔루션 구축·PoC, 시스템 연동, AI Agent 및 MCP 경험(직행 표기)",
+        "evidence": "원티드 공고 상세에서 향후 마감과 주소를 확인. 직행에서 고용·학력 표기 대조.",
+        "tags": [
+          "FDE",
+          "AI Solution Architect",
+          "AI Security",
+          "PoC",
+          "MCP"
+        ],
+        "sources": [
+          {
+            "label": "플랫폼 공고 원문",
+            "url": "https://www.wanted.co.kr/wd/403940"
+          },
+          {
+            "label": "동일 공고 조건 대조",
+            "url": "https://zighang.com/recruitment/5b580c06-6844-49aa-afc4-4650113c047e"
+          }
+        ]
+      },
+      {
+        "id": "job-518035322dd0618d0934",
+        "company": "씨그로",
+        "title": "[인턴] AI 프로덕트 컨설턴트 / PM (Forward Deployed Engineer)",
+        "role": "FDE · AI 프로덕트 컨설팅 · Agentic Coding",
+        "url": "https://www.wanted.co.kr/wd/398616",
+        "location": "서울 관악구 남현3길 61, 411호",
+        "experience": "신입",
+        "education": "학력 무관(사람인 동일 공고)",
+        "employment": "인턴 6개월, 정규직 전환 가능",
+        "salary": null,
+        "salaryMin": null,
+        "salaryMax": null,
+        "published": null,
+        "verified": "2026-12-22",
+        "deadline": "2026-12-25",
+        "availability": "모집중",
+        "duties": "고객 문제·우선순위 정의, AI 코딩 에이전트로 프로토타입 구현·배포, 개발팀 인계와 출시 후 검증",
+        "requirements": "AI 생성 결과 검증, API와 데이터 구조 이해 또는 학습 의지, 화면 설계·고객 설명 역량",
+        "preferred": null,
+        "evidence": "원티드와 사람인에서 신입·6개월 인턴·12월 25일 마감 확인. 사람인 학력무관.",
+        "tags": [
+          "FDE",
+          "Agentic Coding",
+          "AI Native",
+          "프로토타이핑",
+          "PM"
+        ],
+        "sources": [
+          {
+            "label": "플랫폼 공고 원문",
+            "url": "https://www.wanted.co.kr/wd/398616"
+          },
+          {
+            "label": "동일 공고 조건 대조",
+            "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55587878"
+          }
+        ]
+      },
+      {
+        "id": "job-90749681e02628a54f3b",
+        "company": "에임인텔리전스",
+        "title": "Global Forward-Deployed Engineer",
+        "role": "Global FDE · AI 제품 고객사 배포·통합",
+        "url": "https://www.wanted.co.kr/wd/396078",
+        "location": "서울 강남구 테헤란로 123, 9층. 해외 출장 가능 요건.",
+        "experience": "원티드 신입 이상, 리멤버 경력 무관. 고객 환경에 독립적으로 배포·통합하는 역량 필수.",
+        "education": "학력 무관(리멤버)",
+        "employment": "정규직(직행 동일 공고 표기)",
+        "salary": null,
+        "salaryMin": null,
+        "salaryMax": null,
+        "published": null,
+        "verified": "2026-12-22",
+        "deadline": "상시채용(원티드) / 채용 시 마감(리멤버)",
+        "availability": "모집중",
+        "duties": "고객 인프라 조사, AI 제품 설치·연동·업그레이드, 통합 테스트, 배포 자동화 및 문서화",
+        "requirements": "Kubernetes 설치·운영, Linux·컨테이너·네트워크, API·스크립팅, 영어 기술 미팅과 해외 출장",
+        "preferred": null,
+        "evidence": "원티드 상세에 상시채용 및 주소·요건 표시. 리멤버 동일 공고에서 간편지원 버튼과 경력·학력 조건 확인.",
+        "tags": [
+          "FDE",
+          "AI 제품",
+          "Kubernetes",
+          "Docker",
+          "통합 테스트",
+          "배포 자동화"
+        ],
+        "sources": [
+          {
+            "label": "플랫폼 공고 원문",
+            "url": "https://www.wanted.co.kr/wd/396078"
+          },
+          {
+            "label": "동일 공고 조건 대조",
+            "url": "https://career.rememberapp.co.kr/job/posting/351943"
+          },
+          {
+            "label": "동일 공고 조건 대조",
+            "url": "https://zighang.com/recruitment/632fe87f-6e6c-4198-a284-f71a3e1309ad"
+          }
+        ]
       }
     ],
     "user": {
@@ -4965,9 +5127,68 @@
         "gaps": [],
         "reason": "공고와 프로필의 확인된 기술·지역·경력·학력 조건을 비교한 규칙 점수. 합격 확률 아님.",
         "uncertainties": []
+      },
+      "job-4fadf54c39591fbc4f75": {
+        "eligible": true,
+        "score": 80,
+        "priority": "A",
+        "matches": [
+          "python",
+          "rag",
+          "llm",
+          "sql"
+        ],
+        "gaps": [],
+        "reason": "공고와 프로필의 확인된 기술·지역·경력·학력 조건을 비교한 규칙 점수. 합격 확률 아님.",
+        "uncertainties": [
+          "salary"
+        ]
+      },
+      "job-28e9956fa77aa7317d4a": {
+        "eligible": true,
+        "score": 60,
+        "priority": "B",
+        "matches": [],
+        "gaps": [],
+        "reason": "공고와 프로필의 확인된 기술·지역·경력·학력 조건을 비교한 규칙 점수. 합격 확률 아님.",
+        "uncertainties": [
+          "salary"
+        ]
+      },
+      "job-518035322dd0618d0934": {
+        "eligible": true,
+        "score": 60,
+        "priority": "B",
+        "matches": [],
+        "gaps": [],
+        "reason": "공고와 프로필의 확인된 기술·지역·경력·학력 조건을 비교한 규칙 점수. 합격 확률 아님.",
+        "uncertainties": [
+          "salary"
+        ]
+      },
+      "job-90749681e02628a54f3b": {
+        "eligible": true,
+        "score": 65,
+        "priority": "B",
+        "matches": [
+          "자동화"
+        ],
+        "gaps": [],
+        "reason": "공고와 프로필의 확인된 기술·지역·경력·학력 조건을 비교한 규칙 점수. 합격 확률 아님.",
+        "uncertainties": [
+          "salary"
+        ]
       }
     },
     "scans": [
+      {
+        "at": "2026-12-22T21:07:38.000+09:00",
+        "status": "partial",
+        "added": 4,
+        "updated": 0,
+        "attemptedChannels": 14,
+        "remoteSearches": 14
+      },
       {
         "at": "2026-12-22T09:05:48.000+09:00",
         "status": "partial",
