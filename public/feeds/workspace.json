@@ -3866,6 +3866,163 @@
             "url": "https://groupby.kr/positions/14199"
           }
         ]
+      },
+      {
+        "id": "job-ec95a64f15e801b5f3c7",
+        "company": "아이티윈스",
+        "title": "AI Native 제품 개발자 채용",
+        "role": "AI Native Product Engineer · AI 도구 기반 제품 개발",
+        "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55690818",
+        "location": "서울 금천구 가산디지털2로 108, 뉴티캐슬 910호",
+        "experience": "경력 무관(신입 포함)",
+        "education": "학력 무관",
+        "employment": "정규직(수습 3개월)",
+        "salary": null,
+        "salaryMin": null,
+        "salaryMax": null,
+        "published": null,
+        "verified": "2026-12-23",
+        "deadline": "2026-12-27 23:59 KST",
+        "availability": "모집중",
+        "duties": "AI 개발 도구로 제품 구현 및 생성 코드 분석·수정·검증. 담당 제품 범위 미확인.",
+        "requirements": "개발 언어·프레임워크 1개 이상, OS·네트워크·DB 기초, Claude Code·Codex·Cursor 등 사용 및 생성 코드 검증",
+        "preferred": "서비스 배포·운영, 에이전트를 이용한 개발 및 테스트 자동화",
+        "evidence": "사람인 원문에 입사지원, 12월 27일 23:59 마감, 학력·경력 무관과 정규직 및 주소 표시.",
+        "tags": [
+          "AI Native",
+          "Claude Code",
+          "Codex",
+          "Cursor",
+          "Product Engineer",
+          "테스트 자동화"
+        ],
+        "sources": [
+          {
+            "label": "채용 원문",
+            "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55690818"
+          }
+        ]
+      },
+      {
+        "id": "job-ec788cd1c3b5d1ce74a2",
+        "company": "메이드코프",
+        "title": "AI 플랫폼 풀스택 개발자",
+        "role": "AI Application Engineer · LLM 에이전트 · 풀스택",
+        "url": "https://www.wanted.co.kr/wd/404273",
+        "location": "서울 성동구 성수일로8길 55, 패스트파이브 성수 2호점",
+        "experience": "경력 무관, 직장 경력 없는 지원자와 대학생 지원 가능",
+        "education": "학력 무관(고용24 동일 공고)",
+        "employment": "6개월 계약직. 평가 후 6개월 연장 가능, 총 1년 만료 시 정규직 전환 검토.",
+        "salary": "세전 연 6,500만 원 환산 고정급(최초 계약 6개월)",
+        "salaryMin": 6500,
+        "salaryMax": 6500,
+        "published": null,
+        "verified": "2026-12-23",
+        "deadline": "상시채용. 2027년 1월 합류.",
+        "availability": "모집중",
+        "duties": "사내 업무 OS와 LLM 에이전트를 풀스택으로 구현. 문서 검색·도구 호출·구조화 출력·상태 복구와 자동 평가·단계 배포.",
+        "requirements": "프론트엔드·API·DB 연결, LLM 검색·도구 연동, 인증·권한·운영 설계 및 배포 품질 관리",
+        "preferred": "LangGraph 체크포인트, 구조화 출력, 평가와 배포의 연동",
+        "evidence": "원티드에 상시채용·1월 합류·6개월 계약 명시. 고용24 동일 상세에 학력무관과 연 환산 고정급 6,500만 원 표기.",
+        "tags": [
+          "AI Agent",
+          "LLM",
+          "RAG",
+          "Claude Code",
+          "Codex",
+          "자동 평가",
+          "E2E"
+        ],
+        "sources": [
+          {
+            "label": "채용 원문",
+            "url": "https://www.wanted.co.kr/wd/404273"
+          },
+          {
+            "label": "고용24 동일 공고·급여",
+            "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=CWT&infoTypeGroup=tb_workinfogubun&wantedAuthNo=404273"
+          }
+        ]
+      },
+      {
+        "id": "job-d0f231a7396e862de31f",
+        "company": "업마운트",
+        "title": "AI 네이티브 풀사이클 개발자 (백엔드·프론트엔드·데브옵스, 1~3년)",
+        "role": "AI Native Product Engineer · Agentic Coding · 풀스택/DevOps",
+        "url": "https://www.wanted.co.kr/wd/403502",
+        "location": "서울 강남구 봉은사로25길 5, 401호",
+        "experience": "개발 1~3년 또는 동등한 프로젝트·운영 경험",
+        "education": "직행 동일 공고 학력 무관, 원티드 본문 학위 요건 미기재",
+        "employment": "정규직(직행 동일 공고 표기)",
+        "salary": null,
+        "salaryMin": null,
+        "salaryMax": null,
+        "published": null,
+        "verified": "2026-12-23",
+        "deadline": "상시채용",
+        "availability": "모집중",
+        "duties": "코딩 에이전트로 백엔드 API·웹 콘솔·인프라 개발, 테스트·롤백 계획, 배포와 온콜 및 운영 자동화",
+        "requirements": "코딩 에이전트 결과 검토, HTTP API·RDB·Git·Linux·컨테이너, 실사용 서비스 배포 및 운영 경험(회사·사이드·오픈소스 인정)",
+        "evidence": "원티드에 상시채용과 주소·경력 대체 가능 조건 명시. 직행 동일 공고 정규직과 학력무관 표기.",
+        "tags": [
+          "AI Native",
+          "Agentic Coding",
+          "Claude Code",
+          "Codex",
+          "E2E",
+          "DevOps",
+          "테스트"
+        ],
+        "sources": [
+          {
+            "label": "채용 원문",
+            "url": "https://www.wanted.co.kr/wd/403502"
+          },
+          {
+            "label": "직행 조건 대조",
+            "url": "https://zighang.com/recruitment/b8633a23-72b2-46e2-85c5-be7ee29695b1"
+          }
+        ]
+      },
+      {
+        "id": "job-971f2a48f430bf10ee4c",
+        "company": "Delight.ai (센드버드)",
+        "title": "AI Agent Engineer, Intern",
+        "role": "AI Agent Engineer · 고객 서비스 RAG·툴 연동",
+        "url": "https://delight.ai/job/8276676002",
+        "location": "서울. 기업 공식 채용 페이지의 서울 오피스는 강남구 선릉로 514, 17층. 역할별 상세 출근지 미기재.",
+        "experience": "인턴. Python과 백엔드 개발 경험 요구. 최소 연차 미기재.",
+        "education": "학위 요건 원문 미기재",
+        "employment": "인턴 8~12주(협의 가능), 정규직 전환 여부 미기재",
+        "salary": null,
+        "salaryMin": null,
+        "salaryMax": null,
+        "published": null,
+        "verified": "2026-12-23",
+        "deadline": "원문 마감일 미기재, 지원 양식 열림",
+        "availability": "모집중",
+        "duties": "AI 에이전트 프로토타입 구현, RAG·지식 기반 및 맞춤 도구의 백엔드 API 연동, 테스트 및 배포",
+        "requirements": "Python과 Django·FastAPI·Express 등 서버 개발 경험, 문서화 및 협업",
+        "preferred": "LangChain 등 프레임워크, 클라우드 서버리스, AI 제품 UX",
+        "evidence": "기업 공식 상세에서 Apply now 링크·지원 양식과 서울 근무 및 8~12주 인턴 조건 확인.",
+        "tags": [
+          "AI Agent",
+          "LLM",
+          "RAG",
+          "FastAPI",
+          "Python",
+          "프로덕션 배포"
+        ],
+        "sources": [
+          {
+            "label": "채용 원문",
+            "url": "https://delight.ai/job/8276676002"
+          },
+          {
+            "label": "기업 공식 서울 오피스 안내",
+            "url": "https://delight.ai/ko/careers"
+          }
+        ]
       }
     ],
     "user": {
@@ -5341,9 +5498,70 @@
         "uncertainties": [
           "salary"
         ]
+      },
+      "job-ec95a64f15e801b5f3c7": {
+        "eligible": true,
+        "score": 65,
+        "priority": "B",
+        "matches": [
+          "자동화"
+        ],
+        "gaps": [],
+        "reason": "공고와 프로필의 확인된 기술·지역·경력·학력 조건을 비교한 규칙 점수. 합격 확률 아님.",
+        "uncertainties": [
+          "salary"
+        ]
+      },
+      "job-ec788cd1c3b5d1ce74a2": {
+        "eligible": true,
+        "score": 65,
+        "priority": "B",
+        "matches": [
+          "llm"
+        ],
+        "gaps": [],
+        "reason": "공고와 프로필의 확인된 기술·지역·경력·학력 조건을 비교한 규칙 점수. 합격 확률 아님.",
+        "uncertainties": []
+      },
+      "job-d0f231a7396e862de31f": {
+        "eligible": true,
+        "score": 55,
+        "priority": "C",
+        "matches": [
+          "자동화"
+        ],
+        "gaps": [],
+        "reason": "공고와 프로필의 확인된 기술·지역·경력·학력 조건을 비교한 규칙 점수. 합격 확률 아님.",
+        "uncertainties": [
+          "salary"
+        ]
+      },
+      "job-971f2a48f430bf10ee4c": {
+        "eligible": true,
+        "score": 60,
+        "priority": "B",
+        "matches": [
+          "python",
+          "fastapi",
+          "langchain",
+          "rag"
+        ],
+        "gaps": [],
+        "reason": "공고와 프로필의 확인된 기술·지역·경력·학력 조건을 비교한 규칙 점수. 합격 확률 아님.",
+        "uncertainties": [
+          "salary"
+        ]
       }
     },
     "scans": [
+      {
+        "at": "2026-12-23T21:00:41.000+09:00",
+        "status": "partial",
+        "added": 4,
+        "updated": 0,
+        "attemptedChannels": 14,
+        "remoteSearches": 14
+      },
       {
         "at": "2026-12-23T09:08:26.000+09:00",
         "status": "partial",
