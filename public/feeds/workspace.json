@@ -3487,13 +3487,13 @@
         "salaryMin": null,
         "salaryMax": null,
         "published": null,
-        "verified": "2026-12-21",
+        "verified": "2026-12-24",
         "deadline": "채용 시 마감",
-        "availability": "모집중",
+        "availability": "마감",
         "duties": "고객 요구를 AI 솔루션으로 구현하고 클라우드·온프레미스 배포, 운영 모니터링과 배포 자동화 수행.",
         "requirements": "Python·Java·JavaScript 중 하나 이상의 서비스 개발·운영 경험, 웹 설계·구현, 기술 의사결정 문서화 및 협업.",
         "preferred": "Dify·n8n·LangGraph 에이전트 워크플로, CI/CD, 서비스 확장성 개선. Claude Code 또는 Codex 지원.",
-        "evidence": "랠릿 공고 상세에서 지원하기와 채용 시 마감 확인. 기업 상세 링크는 별도 공개 ATS로 리디렉션되나 ATS 본문 접근 실패. 기존 브레인크루 Agent Engineer 제외 항목과 별도 직무 제목.",
+        "evidence": "기존 랠릿 공고의 지원 영역이 마감으로 바뀌었고, 원티드 동일 직무도 접수 마감으로 표시됨. 공식 ATS는 본문 미수신.",
         "sourceLevel": "채용 플랫폼 원문 확인",
         "tags": [
           "Product Engineer",
@@ -4021,6 +4021,133 @@
           {
             "label": "기업 공식 서울 오피스 안내",
             "url": "https://delight.ai/ko/careers"
+          }
+        ]
+      },
+      {
+        "id": "job-5af3e807ee4e8afa0a00",
+        "company": "람다256",
+        "title": "Ontology & Knowledge Graph Engineer",
+        "role": "FDE · 온톨로지 · Knowledge Graph · AI Application",
+        "url": "https://www.wanted.co.kr/wd/390967",
+        "location": "원티드 상세 주소 서울 서초구 강남대로 369 DF Tower 7층. 리멤버 요약의 강남구 표기와 상이해 실제 출근지 확인 필요.",
+        "experience": "원티드 신입~7년, 리멤버 경력 무관",
+        "education": "학력 무관(리멤버 동일 공고)",
+        "employment": "정규직(직행 동일 공고 표기)",
+        "salary": null,
+        "salaryMin": null,
+        "salaryMax": null,
+        "published": null,
+        "verified": "2026-12-24",
+        "deadline": "상시채용(원티드), 채용 시 마감(리멤버)",
+        "availability": "모집중",
+        "duties": "고객의 도메인 문제를 모델로 구조화하고, 온톨로지·지식그래프를 분석·탐색·추론 및 AI 솔루션으로 구현. 데이터 검증과 PoC 포함.",
+        "requirements": "RDF와 LPG의 차이, OWL·SHACL 이해, CS 기본기 및 고객 문제 정의·개념 모델링",
+        "preferred": "SPARQL 작성·최적화, RDF Store·Neo4j, RAG와 지식그래프 연계 경험",
+        "evidence": "원티드 동일 직무 상세에 상시채용과 주소 표시. 리멤버 상세에 간편 지원 버튼과 학력·경력 무관 표기.",
+        "tags": [
+          "FDE",
+          "온톨로지",
+          "Knowledge Graph",
+          "RDF",
+          "OWL",
+          "SHACL",
+          "SPARQL",
+          "RAG"
+        ],
+        "sources": [
+          {
+            "label": "채용 원문",
+            "url": "https://www.wanted.co.kr/wd/390967"
+          },
+          {
+            "label": "리멤버 동일 공고·간편지원",
+            "url": "https://career.rememberapp.co.kr/job/posting/348316"
+          },
+          {
+            "label": "직행 고용형태 대조",
+            "url": "https://zighang.com/recruitment/2197a612-eac9-4419-9cb3-fcea1b224481"
+          }
+        ]
+      },
+      {
+        "id": "job-cb47eabea7eadc68978b",
+        "company": "포토위젯",
+        "title": "[인턴] Product Engineer(연계형)",
+        "role": "AI Native Product Engineer · Agentic Coding · 제품 개발 및 QA",
+        "url": "https://www.wanted.co.kr/wd/400056",
+        "location": "서울 서초구 강남대로 327, 대륭서초타워 12층 1212호",
+        "experience": "신입, 앱·웹·서버 중 한 영역의 제작·배포 프로젝트 인정",
+        "education": "학력 무관(사람인 동일 공고 표기)",
+        "employment": "채용연계형 인턴. 원티드 고용조건 6개월, 본문에는 기간 협의. 평가에 따라 전환 검토.",
+        "salary": null,
+        "salaryMin": null,
+        "salaryMax": null,
+        "published": null,
+        "verified": "2026-12-24",
+        "deadline": "2026-12-25(원티드). 잡코리아·사람인은 12/23 접수 종료.",
+        "availability": "모집중",
+        "duties": "제품 문제 정의, 모바일·웹·서버 기능 구현과 출시 지표 확인, 코딩 에이전트로 구현·테스트·QA 및 내부 업무 자동화",
+        "requirements": "앱·웹·서버 중 배포 프로젝트, 코딩 에이전트로 구현한 결과물, 판단·검증 사례와 GitHub 링크, 풀타임 가능",
+        "evidence": "원티드 현재 상세는 12월 25일 채용 마감과 전환형 인턴 명시. 잡코리아·사람인 12월 23일 마감은 별도 기록.",
+        "tags": [
+          "AI Native",
+          "Product Engineer",
+          "Claude Code",
+          "Codex",
+          "Agentic Coding",
+          "테스트 자동화",
+          "E2E"
+        ],
+        "sources": [
+          {
+            "label": "채용 원문",
+            "url": "https://www.wanted.co.kr/wd/400056"
+          },
+          {
+            "label": "잡코리아 동일 공고·마감",
+            "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50426771"
+          },
+          {
+            "label": "사람인 동일 공고·학력 및 마감",
+            "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55660710"
+          }
+        ]
+      },
+      {
+        "id": "job-9d2757e25314b878712e",
+        "company": "에고이즘",
+        "title": "AX Engineer (채용연계형 인턴)",
+        "role": "AX Engineer · AI Application Engineer · 사내 업무 자동화",
+        "url": "https://egoidsm.ninehire.site/job_posting/0oslCSTD",
+        "location": "서울 성동구 연무장19길 5, 에고이즘 성수오피스",
+        "experience": "경력 무관. 실사용 서비스 배포와 로그 기반 문제 해결 경험 요구.",
+        "education": "학위 요건 미기재. 풀타임 근무 가능 필요.",
+        "employment": "채용연계형 3개월 인턴, 평가에 따라 3개월 연장 및 정규직 전환 검토",
+        "salary": null,
+        "salaryMin": null,
+        "salaryMax": null,
+        "published": null,
+        "verified": "2026-12-24",
+        "deadline": "상시 모집",
+        "availability": "모집중",
+        "duties": "현업 요구를 구조화하고 AI 도구·LLM API로 사내 기능과 업무 자동화를 개발·배포하고 운영 개선",
+        "requirements": "React·TypeScript 웹 구현, 생성 코드 검토, 직접 만든 서비스 배포, 로그 분석, DB 설계와 SQL",
+        "preferred": "외부 API 인증·예외·재시도, 운영 장애 대응, 주문·재고·정산 등 커머스 경험",
+        "evidence": "기업 ATS 원문에 상시 모집, 지원하기, 주소와 전환형 인턴 3개월 명시.",
+        "tags": [
+          "AX",
+          "AI Application Engineer",
+          "LLM",
+          "TypeScript",
+          "React",
+          "SQL",
+          "사내 자동화"
+        ],
+        "sources": [
+          {
+            "label": "채용 원문",
+            "url": "https://egoidsm.ninehire.site/job_posting/0oslCSTD"
           }
         ]
       }
@@ -5371,18 +5498,8 @@
         "uncertainties": []
       },
       "job-317748d1e06a5569d7fb": {
-        "eligible": true,
-        "score": 50,
-        "priority": "C",
-        "matches": [
-          "python",
-          "자동화"
-        ],
-        "gaps": [],
-        "reason": "공고와 프로필의 확인된 기술·지역·경력·학력 조건을 비교한 규칙 점수. 합격 확률 아님.",
-        "uncertainties": [
-          "salary"
-        ]
+        "eligible": false,
+        "reason": "target_role_not_verified"
       },
       "job-894fed4d61713e9b7cfa": {
         "eligible": true,
@@ -5551,9 +5668,59 @@
         "uncertainties": [
           "salary"
         ]
+      },
+      "job-5af3e807ee4e8afa0a00": {
+        "eligible": true,
+        "score": 65,
+        "priority": "B",
+        "matches": [
+          "rag"
+        ],
+        "gaps": [],
+        "reason": "공고와 프로필의 확인된 기술·지역·경력·학력 조건을 비교한 규칙 점수. 합격 확률 아님.",
+        "uncertainties": [
+          "salary"
+        ]
+      },
+      "job-cb47eabea7eadc68978b": {
+        "eligible": true,
+        "score": 65,
+        "priority": "B",
+        "matches": [
+          "자동화"
+        ],
+        "gaps": [],
+        "reason": "공고와 프로필의 확인된 기술·지역·경력·학력 조건을 비교한 규칙 점수. 합격 확률 아님.",
+        "uncertainties": [
+          "salary"
+        ]
+      },
+      "job-9d2757e25314b878712e": {
+        "eligible": true,
+        "score": 70,
+        "priority": "B",
+        "matches": [
+          "typescript",
+          "llm",
+          "sql",
+          "자동화"
+        ],
+        "gaps": [],
+        "reason": "공고와 프로필의 확인된 기술·지역·경력·학력 조건을 비교한 규칙 점수. 합격 확률 아님.",
+        "uncertainties": [
+          "salary"
+        ]
       }
     },
     "scans": [
+      {
+        "at": "2026-12-24T09:01:04.000+09:00",
+        "status": "partial",
+        "added": 3,
+        "updated": 1,
+        "attemptedChannels": 14,
+        "remoteSearches": 14
+      },
       {
         "at": "2026-12-23T21:00:41.000+09:00",
         "status": "partial",
